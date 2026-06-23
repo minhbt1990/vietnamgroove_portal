@@ -1,0 +1,275 @@
+.apartment-project-page{background-color: #fff;}
+.sec-breadcrumbs{
+    background-color: #F4F4F4;
+    font-size: 12px;
+    color: #555;
+    height: 40px;
+    padding-top: 2px;
+}
+.breadcrumbs>.item:not(:last-child):after{
+    padding: 0 2px;
+}
+.sa-listing{
+    background-color: #fff;
+    padding: 12px;
+}
+.sa-listing .a-listing{
+    background: rgba(21, 90, 169, 0.1);
+    border-radius: 5px;
+    height: 30px;
+    padding: 7px 10px;
+    margin: 0 4px 8px 0;
+    display: inline-block;
+    font-size: 12px;
+    color: #242933;
+    position: relative;
+}
+.sa-listing .a-listing.a-sort{
+    background-color: #EF7733;
+    width: 30px;
+    color: transparent;
+}
+.sa-listing .a-listing.a-sort .ic-sort:before{
+    background: url('/assets/images/ver-5/mobile/mobile-icons-v5.svg') no-repeat 1px -627px;
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    left: 5px;
+    top: 5px;
+}
+.bl-img .img{
+    position: relative;
+    overflow: hidden;
+    display: block;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    z-index: 0;
+}
+.bl-img .img:before {
+    content: "";
+    display: block;
+    position: relative;
+    z-index: 2;
+}
+.bl-img .img>img{
+    z-index: 1;
+    -o-object-fit: cover;
+    object-fit: cover;
+    position: absolute;
+    width: 100%!important;
+    height: 100%!important;
+    top: 0;
+    left: 0;
+}
+.bl-apartment .bl-img .img:before{
+	padding-top: 39%;
+}
+.bl-info-ap .title-apartment{
+	color: #242933;
+	font-size: 20px;
+	font-weight: bold;
+	margin: 14px 0 5px;
+}
+.bl-apartment .bl-info-ap{
+	padding: 0 12px;
+}
+.bl-info-ap .p-status{
+	background: rgba(21, 90, 169, 0.1);
+	border-radius: 4px;
+	font-size: 12px;
+	color: #4F4F4F;
+	height: 24px;
+	padding: 4px 9px;
+	display: inline-block;
+	margin-bottom: 13px;
+}
+.bl-info-ap .a-readmore-apartment{
+	display: inline-block;
+	font-size: 14px;
+	color: #155AA9;
+	font-style: italic;
+	text-decoration-line: underline;
+	font-weight: bold;
+	position: relative;
+	margin-bottom: 10px;
+}
+.bl-info-ap .a-readmore-apartment:after{
+	content: '';
+	display: inline-block;
+	background: url('/assets/images/ver-5/mobile/mobile-icons-v5.svg') no-repeat -549px -33px;
+	position: absolute;
+    right: -17px;
+    top: 2px;
+    width: 15px;
+    height: 15px;
+}
+.bl-apartment-project .bl-title .h-title{
+    font-size: 21px;
+    color: #242933;
+    font-weight: bold;
+    margin: 10px 0 12px;
+}
+.bl-apartment-project .bl-title .ic-sort:before{
+    background-image: url('/assets/images/ver-5/mobile/mobile-icons-v5.svg');
+    width: 25px;
+    height: 25px;
+    background-position: -125px 6px;
+    position: absolute;
+    left: 3px;
+    top: 3px;
+}
+.bl-apartment-project .bl-title .btn{
+    width: 32px;
+    height: 32px;
+    background: #FFFFFF;
+    border: 1px solid #EAEAEB;
+    border-radius: 4px;
+}
+.bl-apartment-project .bl-title{
+    position: relative;
+    padding: 0 12px
+}
+.bl-apartment-project .bl-title .dropdown{
+    position: absolute;
+    right: 12px;
+    top: -4px;
+}
+.bl-apartment-project .bl-title .dropdown-menu{
+    left: inherit;
+    right: 0;
+    min-width: max-content;
+    padding: 0;
+}
+.bl-apartment-project .bl-title .ul-check-radio.i-radio li {
+    padding: 10px 10px 9px 20px;
+}
+.bl-apartment-project .tab-menu{
+	border-bottom: 1px solid #aaa;
+	margin: 0 0 12px 12px;
+}
+.bl-apartment-project .tab-menu .item {
+    display: inline-block;
+    font-size: 16px;
+    color: #AAAAAA;
+    margin-right: 15px;
+    letter-spacing: -0.32px;
+    position: relative;
+    padding-bottom: 4px;
+}
+.bl-apartment-project .tab-menu .item.active {
+    color: #EF7733;
+}
+.bl-apartment-project .tab-menu .item.active:before {
+    content: '';
+    display: inline-block;
+    background: #EF7733;
+    width: 70%;
+    height: 4px;
+    position: absolute;
+    bottom: 0;
+    left: 12px;
+}
+
+.bl-apartment-project .item-listing{
+	margin-bottom: 25px;
+}
+.bl-apartment-project .bl-info-listing .h3-title-price, .listing-popular .bl-info-listing .h3-title-price{
+	margin: 5px 0 8px;
+}
+.bl-apartment-project .bl-info-listing .p-info-listing{
+	margin-bottom: 8px;
+}
+.bl-apartment-project .bl-info-listing .p-location{
+	margin-bottom: 7px;
+}
+.bl-apartment-project .btn-readmore, .listing-popular .btn-readmore{
+    width: 100%;
+    background-color: #fff;
+    border: 1px solid #0D58AC;
+    border-radius: 4px;
+    height: 52px;
+    font-size: 14px;
+    color: #0D58AC;
+    font-weight: normal;
+    padding-top: 6px;
+    margin-bottom: 25px;
+}
+.bl-apartment-project .tab-content{
+	padding: 0 12px;
+}
+.listing-popular{
+    padding: 0 12px;
+}
+.listing-popular .col-padding{
+    padding: 0 8px;
+}
+.listing-popular .h1-title{
+    font-size: 21px;
+    font-weight: bold;
+    color: #242933;
+    margin: 5px 0 15px;
+}
+.listing-popular .btn-readmore{
+    margin: 25px 0;
+    padding-top: 0;
+}
+.listing-popular .item-listing.item-popular .bl-info-listing .p-location{
+    margin-bottom: 5px;
+}
+.listing-popular .item-listing.item-popular .bl-info-listing .p-location.p-investor{
+    margin-bottom: 3px;
+}
+/* Custom for integrating */
+.dropdown-sort .dropdown-menu{
+    min-width: 212px;
+}
+.bl-listing-popular {
+    overflow: hidden;
+    padding-bottom: 10px;
+    margin: 0px -12px -10px -12px;
+    display: flex;
+    overflow-x: scroll;
+}
+.bl-listing-popular > .col-10:not(:last-child) {
+    margin-right: -15px;
+}
+/* End */
+.bl-apartment-project .owl-carousel .owl-dots {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+.bl-apartment-project .owl-carousel {
+    z-index: 0;
+}
+.bl-apartment-project .btn-readmore {
+    padding-top: 0px;
+}
+.bl-special-custom {
+    width: 260px;
+    height: 260px;
+    top: -80px;
+    left: -142px;
+    font-size: 13px;
+    font-weight: 400;
+    z-index: 2;
+    overflow: hidden;
+    position: absolute;
+    right: 0;
+    text-align: center;
+}
+.bl-special-custom>span {
+    display: block;
+    -webkit-transform: rotate(-45deg);
+    -ms-transform: rotate(-45deg);
+    transform: rotate( -45deg);
+    -webkit-transform-origin: right;
+    -ms-transform-origin: right;
+    transform-origin: right;
+    background: #ef7733;
+    width: 260px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    color: #fff;
+}

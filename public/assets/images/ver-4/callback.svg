@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="108px" height="108px" viewBox="0 0 108 108" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 53.2 (72643) - https://sketchapp.com -->
+    <title>Group 3</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <circle id="path-1" cx="50" cy="50" r="50"></circle>
+        <filter x="-7.0%" y="-5.0%" width="114.0%" height="114.0%" filterUnits="objectBoundingBox" id="filter-2">
+            <feOffset dx="0" dy="2" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="2" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.278163243 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="portal_contactbar" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Group-3" transform="translate(4.000000, 2.000000)">
+            <g id="Oval">
+                <use fill="black" fill-opacity="1" filter="url(#filter-2)" xlink:href="#path-1"></use>
+                <use fill="#008FE5" fill-rule="evenodd" xlink:href="#path-1"></use>
+            </g>
+            <image id="Forma-1-2" x="23.6666667" y="23.6666667" width="50" height="50" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADgAAAA4CAYAAACohjseAAAABGdBTUEAALGOfPtRkwAABHJJREFUaAXNmlGIVUUYx9sVo1wx0ZZ1bR+EIpRVUYvUh4LKEFN7ybAHW6hHH3zzwQdhYR982Fiqh8hFNCpzHxIlco0UFsmoSDB2aVUWWrCIAhWNdkXXdvv9L40cz5575szcM/fOB/89Z858/++b/525c2bmbtPMzMxDOTaHut3gbbASTINh8An4CNwDUVtTjsB5tPwkeKWKgu94/hq4UaU+isfVBErcafCCpZUXqd8EohXZnCGghWdFxIm6FpwFi1WI0dICJW4Q2HouqUUiz4AoRSYF+ogzQqPtSSOw6HfOCMq6ruFhdMPVCOyncc9ntdrxmRH5uCMvmLtm0fVE/6HkDD8TT6+XayXHdQ6nHuxyZtkJ6smvgYZ+Q00CXWZMl8Y+g3OPCyGEr4boBIFDfdK3iN0KpkI0vkhM9WAoccr/GHhaN40yCbwZOLkW7A0zCfwjYPZJYo8FjG8NLYFXrF7+Doeh3van186UwLLfgaZV33OzzxQadZVALa/KtL8J9j7YDP4pM7BPLL0mmiD+Dpb6BEhwprnvAwdANPtD9aDOLAZArfYOAfaCaMRJkNnRr+JeZy2+dgriNl9ySJ56UDYCzlfu/P4c9KOFZxmByvRuDelGa+AGpSYFfkkm9aSPLfIh1YOTFKjJZr9n0pc9ecFpSYFKpl7UC9rV3nAl1Ms/LVC9uAfoneZi63AOta90accs37RAOVwAOqNxtV4IWjREZeY9mG6U9nGaGV1XN11wPk0Ha2S5mkC1aQvQC9ylV7S31HAdB1FY1hA1DdPx/QemUPC6ED8t+x4u6B/cLa8HlfwR8CNYrYKDHcX3LaBJqwxrI0gn0NnOMNBZTzHTz2cWdOpgCrhaHwRbbFt9BzGOg38Tye9y3w8WABufj7iAEz5vgmngau9BqIwSrkVzGb+lcH7LSThCXZstrglW5NqTkyyvaoDKR20Nyag/lhf0/7pRrrkiiwgzPuqJEwWSZrkM81BD3cSyXdvxncoKlPEsV6QtUbq+hQRqrI9NQtoD5oJ03HT5qGMCiVySFTcduEhZQ2LMsQFJd3FfB80gnU9D+UPgY5kiba+JalPxU1ScA64rnWS8Xyl8AbRF039r6AebXeAJ4GuXIb4I/jQBfAWKvwJIZKsKEdkDIvNWMrY2X8LhgU/LRqhT/XLyDIF25aulB8WXPQl0troMxGRa8WwsQ6BEdYBvgIZtTNZdlkCJ0u/yWqA/q0IkNlqmQGnSv6IcAbEcYdypZZKRoLRN8GAn6AZl7SQI5W0TZfdgsiU7KHwM1KuNsq9CCpQo7eG0AV6pQgNsa9lDNK3hFx6sBzrar/eQPUTOwfRaMGT5VRaYV30WmR6cz+HMAYU3vGUJn0/SXlB0K4Srs2knUhHHte4CzQe1muTfOjfdTvgMl/viuG+YQCNUw/Yne7sLecwSF4NACdVMvh3U0qOZ4mIRaHpT1+VA39G/QBHTd7kbZG2eK3FDvweZqb1M/x31HHgJbADaArUBLRquA22Wh4B+QxkHVe0/obiNz9/t6XMAAAAASUVORK5CYII="></image>
+        </g>
+    </g>
+</svg>

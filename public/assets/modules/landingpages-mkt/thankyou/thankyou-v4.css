@@ -1,0 +1,13 @@
+.thankyou-box a {
+	text-transform: uppercase;
+}
+
+.active.myModal {
+	z-index: 1049;
+}
+.h5-info-mail{
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #1E1E1E;
+}

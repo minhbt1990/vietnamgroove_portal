@@ -1,0 +1,17 @@
+a {
+    color:inherit;
+}
+.list-layout-1 .item+.item {
+    margin-top:0;
+}
+.list-layout-1 .title {
+    margin-top:0;
+}
+.format-typepro {
+    top: 3px;
+}
+.bl-a-chat .close {
+    position: relative;
+    float: none;
+    opacity: 1;
+}

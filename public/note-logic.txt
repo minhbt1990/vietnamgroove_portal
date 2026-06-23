@@ -1,0 +1,41 @@
+*  Trang thái môi giới:
+   1	Môi giới chưa chính thức
+   7	Môi giới chính thức
+   8	Tạm ngừng hợp tác
+* ----------
+*  Trạng thái hợp đồng:
+   17	Đã ký
+   18	Chưa ký
+* ----------
+*  Trạng thái khóa học"
+   10	Mới tạo
+   11	Hoàn thành
+   12	Hủy
+* -----------
+*  Trạng thái môi giới tham gia khóa học"
+   13	Mới đăng ký
+   14	Hoàn thành
+   15	Học lại
+   16	Hủy
+* -----------
+*  Trạng thái yêu cầu của môi giới
+   20	Xác nhận
+   21	Hủy bỏ
+* --------- reqCooperation
+* requestType:
+* 39 : ngưng hợp tác
+* 40 : hợp tác lại
+* --------
+* userTypeId : 4 - agent
+* 3 : owner
+* 2 : normal user
+*/
+
+/** StatusCode
+*  WAITING_FOR_REVIEW: Chờ xét duyệt
+   NEED_UPDATE_INFO: Chờ bổ sung
+   LIVE: Đang rao
+   DEACTIVATED: Ngừng đăng tin
+   REJECT: Từ chối
+   HAS_TRADED: Đã giao dịch 
+*/

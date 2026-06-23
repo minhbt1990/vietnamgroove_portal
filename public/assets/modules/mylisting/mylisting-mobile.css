@@ -1,0 +1,111 @@
+#bl-header-mobile{
+	display: none;
+}
+.bl-my-account{
+	padding: 20px 10px 30px;
+}
+.bl-my-account .bl-listing{
+	margin-bottom: 20px;
+}
+.ajax-loading{
+    left: 30% !important;
+}
+.bl-isOwner {
+    background: rgba(0,0,0,.5);
+    position: absolute;
+    left: 5px;
+    top: 5px;
+    z-index: 8;
+    font-size: 11px;
+    color: #fff;
+    border-radius: 40px;
+    padding: 5px 15px;
+    font-weight: 400;
+}
+.bl-my-account .bl-listings .media-heading a {
+    color: #676767;
+}
+.bl-listing .div-text {
+    font-size: 14px;
+    color: #fff;
+    background-color: rgba(0,0,0,.21);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 34px;
+    padding-top: 8px;
+    text-align: center;
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px;
+}
+/*popup*/
+.modal-popup.modal-detail.popup-shared-detail:before{
+    height: 25%;
+}
+.modal-popup.modal-detail.popup-shared-detail .modal-dialog{
+    display: block;
+    margin: 10px;
+}
+.modal-popup.popup-shared-detail .modal-body{
+    text-align: center;
+    min-height: 175px;
+    padding: 20px;
+}
+.modal-popup.popup-shared-detail .modal-content{
+    border-radius: 12px;
+}
+.popup-shared-detail h3{
+    font-size: 21px;
+    color: #242933;
+    font-weight: bold;
+    margin: 18px 0 15px;
+}
+.popup-shared-detail .bl-a-shared a{
+    width: 48px !important;
+    height: 50px !important;
+    background: #fff;
+    border: 1px solid #BBC7CD;
+    border-radius: 6px;
+    display: inline-block !important;
+    margin: 0 8px;
+}
+.popup-shared-detail .bl-a-shared .ic{
+    position: relative;
+}
+.popup-shared-detail .bl-a-shared .ic:before{
+    width: 48px;
+    height: 50px;
+    position: absolute;
+    top: 0;
+    left: -24px;
+    background-image: url('/assets/images/ver-5/desktop-icons-v5.svg');
+}
+.popup-shared-detail .bl-a-shared .ic.ic-mess:before{
+    background-position: -490px 8px;
+}
+.popup-shared-detail .bl-a-shared .ic.ic-fb:before{
+    background-position: -490px -38px;
+}
+.popup-shared-detail .bl-a-shared .ic.ic-mail:before{
+    background-position: -490px -79px;
+}
+.popup-shared-detail .bl-a-shared .ic.ic-zalo:before{
+    background-position: -490px -113px;
+}
+.modal-popup.popup-shared-detail .closed {
+    background: url(/assets/modules/detail/images/ic-close-popup.svg) no-repeat center;
+    right: 15px;
+    width: 20px;
+    height: 20px;
+    top: 15px;
+    position: absolute;
+    z-index: 2;
+    border: 0px;
+}
+.modal-popup.popup-shared-detail .closed:before{
+    display: none;
+}
+.popup-shared-detail .modal-content:before{
+    content: unset;
+}

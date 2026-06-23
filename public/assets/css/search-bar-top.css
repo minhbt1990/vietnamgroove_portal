@@ -1,0 +1,675 @@
+.se-filter{
+	background-color: #fff;
+	padding: 21px 0;
+}
+.se-filter .dropdown-sort{
+	margin: 0;
+}
+.se-filter .dropdown-sort .btn{
+	width: 100%;
+}
+.se-filter .dropdown-sort .dropdown-searching:after {
+    color: #8E8E93;
+    top: 8px;
+    right: 7px;
+}
+.se-filter .dropdown-sort.bds .dropdown-searching:after{
+    right: 15px;
+}
+.se-filter .dropdown-sort .btn, .col-property .ms-options-wrap > button, .se-filter .col-item .dropdown-sort.bds .btn, .col-property .select, .col-direction .ms-options-wrap > button, .se-filter .col-progress-project .ms-options-wrap button {
+    background-color: #F4F4F4;
+    height: 40px;
+    border-radius: 4px;
+    border: 1px solid #F4F4F4;
+    width: 100%;
+    text-align: left;
+    color: #242933;
+    font-size: 14px;
+    text-transform: none;
+    font-weight: normal;
+    padding: 0 8px;
+    vertical-align: middle;
+}
+
+.se-filter .dropdown-sort .btn, .col-property .ms-options-wrap > button, .se-filter .col-item .dropdown-sort.bds .btn, .col-property .select, .col-status .ms-options-wrap > button, .se-filter .col-progress-project .ms-options-wrap button {
+    background-color: #F4F4F4;
+    height: 40px;
+    border-radius: 4px;
+    border: 1px solid #F4F4F4;
+    width: 100%;
+    text-align: left;
+    color: #242933;
+    font-size: 14px;
+    text-transform: none;
+    font-weight: normal;
+    padding: 0 8px;
+    vertical-align: middle;
+}
+
+.col-property .select{
+    background-image: none;
+}
+#select-type-price.div-select.btn-select:after{
+    right: 12px;
+}
+.se-filter .row-topsearch{
+	margin: 0;
+}
+.se-filter .col-bds [class*='col-md-']{
+	padding: 0;
+}
+.se-filter .col-item{
+	padding: 0 0 0 8px;
+}
+.se-filter .col-item .row{
+	margin: 0 -4px;
+}
+.se-filter .col-item [class*='col-md-']{
+	padding: 0 4px;
+}
+.se-filter .ms-options-wrap > button{
+	margin-top: 0;
+}
+.se-filter .ms-options-wrap > button:after {
+    content: '\f107';
+    display: inline-block;
+    font: normal normal normal 18px/1 FontAwesome;
+    margin-left: 2px;
+    position: absolute;
+    font-size: 22px;
+    color: #8E8E93;
+    top: 8px;
+    right: 10px;
+    border: 0;
+    margin-top: 0;
+    width: initial;
+    height: inherit;
+}
+.se-filter .col-bds .form-control, .se-filter .dropdown-sort.bds .btn{
+	border: 1px solid #C4C4C4;
+	background-color: #fff;
+}
+.se-filter .dropdown-sort.bds .btn{
+	border-radius: 4px 0 0 4px;
+}
+.se-filter .col-bds .form-control{
+	border-radius: 0 4px 4px 0;
+	box-shadow: none;
+    height: 40px;
+    border-left: 0;
+    color: #242933;
+    font-size: 14px;
+    padding: 6px 8px;
+}
+.search-page-listing, .sec-breadcrumbs{
+	z-index: 0;
+}
+.se-filter .col-item .btn-search{
+	width: 100%;
+	background: #EF7733;
+	border-radius: 4px;
+	font-weight: normal;
+	font-size: 14px;
+}
+.se-filter .col-item .btn-search:hover{
+	border: 1px solid #EF7733;
+}
+.se-filter .col-item .btn-sort{
+	background-color: #fff;
+	border: 1px solid #155AA9;
+	border-radius: 4px;
+	color: #155AA9;
+	font-weight: normal;
+	font-size: 14px;
+	width: 100%;
+	text-transform: none;
+	vertical-align: middle;
+	text-align: left;
+	padding-left: 12px;
+}
+.se-filter .col-item .btn-sort:after{
+	width: 25px;
+	height: 25px;
+	content: '';
+	background: url('/assets/images/ver-5/desktop-icons-v5.svg') no-repeat 2px -401px;
+	display: inline-block;
+	position: absolute;
+	right: 7px;
+    top: 6px;
+}
+.se-filter .col-bds .ic-search:before{
+	width: 20px;
+	height: 20px;
+	background: url('/assets/images/ver-5/desktop-icons-v5.svg') no-repeat 3px -368px;
+	position: absolute;
+	right: 8px;
+    top: 10px;
+}
+.se-filter .dropdown-sort.bds .dropdown-menu{
+	min-width: 92px;
+}
+.se-filter .ms-options-wrap > .ms-options > .ms-search input, .search-muaban .ms-search{
+	display: none;
+}
+.se-filter label.checkbox>span, .se-filter .ms-options-wrap label.checkbox>span, .search-muaban .ms-options-wrap label.checkbox>span {
+    width: 18px;
+    height: 18px;
+    background: url(/assets/images/ver-5/desktop-icons-v5.svg) no-repeat -81px -45px transparent;
+    border: 0;
+    left: 0;
+    top: 3px;
+}
+.se-filter label.checkbox>span:before, .se-filter .ms-options-wrap label.checkbox>span:before, .search-muaban .ms-options-wrap label.checkbox>span:before{
+    background: url(/assets/images/ver-5/desktop-icons-v5.svg) no-repeat -81px -5px transparent;
+    border: 0;
+    border-radius: 0;
+    transform: translate(0, 0) rotate(0);
+    -webkit-transform: translate(0, 0) rotate(0);
+    -ms-transform: translate(0, 0) rotate(0);
+    width: 18px;
+    height: 18px;
+    top: 2px;
+    left: 0px;
+}
+.se-filter .ms-options-wrap > .ms-options > .ms-selectall.global, .search-muaban .ms-options-wrap > .ms-options > .ms-selectall.global {
+    display: block;
+    padding: 6px 10px 9px 48px !important;
+    border-bottom: 1px solid #e4e4e4;
+    margin: 0;
+    font-size: 14px !important;
+    color: #242933;
+}
+.se-filter .ms-options-wrap > .ms-options > .ms-selectall.global >span, .search-muaban .ms-options-wrap > .ms-options > .ms-selectall.global >span{
+	left: 21px !important;
+    top: 9px;
+}
+.se-filter .ms-options-wrap > .ms-options, .search-muaban .ms-options-wrap > .ms-options{
+    padding: 0;
+    border: 1px solid #EEEFEE;
+    border-radius: 4px;
+    min-width: 190px;
+    box-shadow: none;
+    margin: 2px 0 0 4px;
+}
+.search-muaban .ms-options-wrap > .ms-options{
+    margin-left: 0;
+}
+.search-muaban .ms-options-wrap > .ms-options > ul{
+    padding-top: 3px;
+}
+.se-filter .ms-options-wrap > .ms-options > ul label, .search-muaban .ms-options-wrap > .ms-options > ul label {
+    font-weight: normal;
+    padding: 2px 2px 4px 28px;
+    font-size: 14px;
+    margin: 1px;
+    border: 0;
+    color: #242933;
+}
+.se-filter .ms-options-wrap > .ms-options li, .ul-check-radio li, .search-muaban .ms-options-wrap > .ms-options li{
+    padding: 7px 10px 4px 20px;
+    border-bottom: 1px solid #e4e4e4;
+}
+.se-filter .ms-options-wrap > .ms-options > ul li.selected label, .se-filter .ms-options-wrap > .ms-options > ul label.focused, .se-filter .ms-options-wrap > .ms-options > ul label:hover,
+.search-muaban .ms-options-wrap > .ms-options > ul li.selected label, .search-muaban .ms-options-wrap > .ms-options > ul label.focused, .search-muaban .ms-options-wrap > .ms-options > ul label:hover{
+	background-color: transparent;
+}
+.se-filter .ms-options-wrap > .ms-options li:last-child, .ul-check-radio li:last-child, .search-muaban .ms-options-wrap > .ms-options li:last-child {
+    border-bottom: 0;
+}
+.search-muaban .col-district .ms-options-wrap > .ms-options > ul{
+    padding: 0;
+}
+.search-muaban .ms-options-wrap > button:focus, .search-muaban .ms-options-wrap > button{
+    font-size: 14px;
+    color: #242933;
+    background: #F4F4F4;
+    border: 0;
+}
+.search-muaban .ms-options-wrap > .ms-options{
+    padding-top: 0 !important;
+}
+.ul-check-radio{
+	padding: 0;
+	margin: 0;
+}
+.ul-check-radio li{
+	list-style: none;
+	padding-bottom: 3px;
+}
+.se-filter .dropdown-sort .dropdown-menu{
+	border: 1px solid #EEEFEE;
+	box-shadow: none;
+}
+.dropdown-sort.direction .dropdown-menu{
+	min-width: 135px;
+}
+.ul-check-radio li .p-title-li{
+	color: #242933;
+	font-weight: bold;
+	font-size: 14px;
+	margin: 3px 0 6px;
+}
+.se-filter .dropdown-sort .dropdown-menu.radio-group {
+    min-width: 298px;
+    padding: 12px;
+}
+.se-filter .dropdown-sort .dropdown-menu .p-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #242933;
+    margin: 3px 0 6px;
+}
+.se-filter .dropdown-sort .dropdown-menu .ul-check-radio.i-radio .p-title{
+	margin: 1px 0;
+}
+.toggle-radio {
+    display: inline-flex;
+    border-radius: 4px;
+}
+.toggle-radio>input[type=radio] {
+    display: none;
+}
+.toggle-radio>input+label{
+    display: inline-block;
+    margin-bottom: 0;
+    padding: 10px;
+    float: left;
+    cursor: pointer;
+    font-size: 16px;
+    color: #242933;
+    min-width: 39px;
+    height: 42px;
+    text-align: center;
+    font-weight: normal;
+    background: #F4F4F4;
+    border: 1px solid #F4F4F4;
+}
+.toggle-radio>input+label:nth-child(2) {
+    min-width: 67px;
+    border-radius: 4px 0px 0px 4px;
+}
+.toggle-radio>input+label:nth-child(12) {
+    min-width: 49px;
+    border-radius: 0px 4px 4px 0px;
+}
+.toggle-radio>input+label:not(:last-of-type) {
+    border-right: 1px solid #fff;
+}
+.toggle-radio>input:checked+label {
+    transition: background 300ms linear;
+    background: #fff;
+    border: 1px solid #155AA9;
+    color: #155AA9;
+}
+.se-filter-sub{
+	box-shadow: none;
+	padding: 0;
+    margin-top: -27px;
+}
+.filter-house-subpage.se-filter-sub .advance-search{
+	box-shadow: 0px 2px 8px rgba(15, 34, 58, 0.12);
+	padding-right: 20px;
+}
+.se-filter-sub .title-1{
+	color: #242933;
+	font-weight: bold;
+	font-size: 16px;
+	margin-bottom: 10px;
+}
+.se-filter-sub .select, .se-filter-sub .ms-options-wrap{
+	height: 41px;
+    background-color: #F4F4F4;
+    border-radius: 4px;
+    color: #242933;
+    font-weight: normal;
+    font-size: 14px;
+    border: 0;
+    width: 100%;
+}
+.toggle-radio-btn {
+    display: block;
+    border-radius: 4px;
+}
+.toggle-radio-btn>input[type=radio], .toggle-radio-btn>input[type=checkbox] {
+    display: none;
+}
+.toggle-radio-btn>input+label {
+    display: inline-block;
+    padding: 10px;
+    float: left;
+    cursor: pointer;
+    color: #242933;
+    text-align: center;
+    font-weight: normal;
+    background: #F4F4F4;
+    border: 1px solid #F4F4F4;
+    font-size: 14px;
+    min-width: 63px;
+    height: 40px;
+    margin: 0 10px 10px 0;
+    border-radius: 5px;
+}
+.toggle-radio-btn>input:checked+label {
+    transition: background 300ms linear;
+    background: #fff;
+    border: 1px solid #155AA9;
+    color: #155AA9;
+}
+.se-filter-sub .form-group{
+	margin-bottom: 18px;
+	display: flex;
+}
+.se-filter-sub .radio-number .toggle-radio-btn>input+label{
+	min-width: 45px;
+}
+.se-filter-sub .row-area .form-group{
+	margin-bottom: 28px;
+}
+.se-filter-sub .row-area{
+	margin: 0 -10px;
+}
+.se-filter-sub .row-area .col-md-3{
+	padding: 0 10px;
+}
+.se-filter-sub .row-footer{
+	border-top: 1px solid rgba(164, 164, 164, 0.3);
+	margin: 0;
+    padding: 25px 0 3px;
+}
+.se-filter-sub .row-footer .save-filter{
+	max-width: 311px;
+}
+.se-filter-sub .row-footer .save-filter input{
+	height: 48px;
+	border-color: #C4C4C4;
+	color: #8E8E93;
+	font-size: 15px;
+}
+.se-filter-sub .row-footer [class*='col-md-']{
+	padding: 0;
+}
+.se-filter-sub .row-footer .save-filter .btn{
+	color: #155AA9;
+	font-weight: normal;
+	font-size: 15px;
+	border-color: #155AA9;
+	background-color: #fff;
+	height: 48px;
+	padding-top: 6px;
+    margin-left: -1px;
+    text-transform: none;
+}
+.se-filter-sub .row-footer .col-button .btn{
+	height: 48px;
+	border-radius: 4px;
+	font-weight: normal;
+	font-size: 16px;
+	text-transform: none;
+	min-width: 132px;
+    padding-left: 28px;
+}
+.se-filter-sub .row-footer .col-button .btn.btn-search:hover{
+	background-color: #EF7733;
+	border-color: #EF7733;
+}
+.se-filter-sub .row-footer .col-button .btn.btn-reset{
+	color: #242933;
+	background-color: #F4F4F4;
+	border-color: #F4F4F4;
+	margin-right: 7px;
+}
+.se-filter-sub .row-footer .ic:before{
+	background-image: url('/assets/images/ver-5/desktop-icons-v5.svg');
+	width: 25px;
+	height: 25px;
+    position: absolute;
+    left: 20px;
+    top: 10px;
+}
+.se-filter-sub .row-footer .ic.ic-reset:before{
+	background-position: -253px -326px;
+}
+.se-filter-sub .row-footer .ic.ic-search:before{
+	background-position: -261px -364px;
+}
+.search-bar-on-top .dropdown-searching:after {
+    content: '\f107';
+    display: inline-block;
+    font: normal normal normal 18px/1 FontAwesome;
+    margin-left: 2px;
+    color: #EF7733;
+    position: absolute;
+    font-size: 22px;
+    top: 15px;
+}
+.search-muaban .ms-options-wrap > button{
+    background-image: none;
+}
+.search-muaban .ms-options-wrap > button:after{
+    content: '\f107';
+    display: inline-block;
+    font: normal normal normal 18px/1 FontAwesome;
+    margin-left: 2px;
+    position: absolute;
+    font-size: 22px;
+    color: #8E8E93;
+    top: 8px;
+    right: 24px;
+    border: 0;
+    margin-top: 0;
+}
+.col-property .ms-options-wrap > button > span, .col-direction .ms-options-wrap > button > span{
+    width: 80%;
+}
+
+.col-property .ms-options-wrap > button > span, .col-status .ms-options-wrap > button > span{
+    width: 80%;
+}
+
+.col-select-multi .ms-options-wrap > button{
+    background-color: #F4F4F4;
+    border: 0;
+}
+.se-filter .dropdown-chart .dropdown-menu .p-title{
+    margin-bottom: 5px;
+    padding: 12px 12px 0;
+}
+.se-filter .div-chart{
+    padding: 0 12px 20px;
+    border-bottom: 0;
+    margin: 0;
+}
+body .se-filter .irs--flat .irs-from, body .se-filter .irs--flat .irs-single, body .se-filter .irs--flat .irs-to{
+    background-color: transparent;
+    color: #242933;
+    font-size: 12px;
+    font-weight: bold;
+}
+body .se-filter .irs--flat .irs-from:before, body .se-filter .irs--flat .irs-single:before, body .se-filter .irs--flat .irs-to:before{
+    display: none;
+}
+body .se-filter .irs--flat .irs-handle{
+    background: #fff;
+    border: 2px solid #EF7733;
+    box-shadow: 0px 2px 2px rgba(0, 0, 0, 0.1);
+    width: 16px;
+    height: 16px;
+}
+body .bl-s-filter  .irs--flat .irs-bar{
+    background-color: #EF7733;
+}
+body .bl-s-filter  .irs--flat .irs-line{
+    background-color: #e1e4e9
+}
+.se-filter .irs--flat .irs-grid-text{
+    color: #BABABA;
+    font-size: 8px;
+}
+.se-filter .irs--flat .irs-grid-pol{
+    background: #B6D9FD;
+}
+.se-filter .irs-grid-pol.small{
+    background: #ccc;
+}
+.se-filter .dropdown-chart .dropdown-menu{
+    min-width: 370px;
+}
+.search-muaban .ms-options-wrap > .ms-options .optgroup li{
+    padding-left: 0;
+}
+.search-muaban .ms-options-wrap > .ms-options .optgroup li:first-child{
+    border-top: 1px solid #e4e4e4;
+    margin-top: 4px;
+}
+.se-filter .dropdown-sort.direction .dropdown-menu, .se-filter .dropdown-sort.year .dropdown-menu{
+    height: 164px;
+    overflow-y: scroll;
+}
+.se-filter .dropdown-sort .dropdown-menu::-webkit-scrollbar, .search-muaban .ms-options-wrap > .ms-options::-webkit-scrollbar {
+  width: 6px;
+}
+/* Track */
+.se-filter .dropdown-sort .dropdown-menu::-webkit-scrollbar-track, .search-muaban .ms-options-wrap > .ms-options::-webkit-scrollbar-track{
+  box-shadow: none; 
+  border-radius: 20px;
+  background: #fff;
+}
+ 
+/* Handle */
+.se-filter .dropdown-sort .dropdown-menu::-webkit-scrollbar-thumb, .search-muaban .ms-options-wrap > .ms-options::-webkit-scrollbar-thumb {
+  background: rgba(74,74,74,.35); 
+  border-radius: 20px;
+}
+
+/* Handle on hover */
+.se-filter .dropdown-sort .dropdown-menu::-webkit-scrollbar-thumb:hover, .search-muaban .ms-options-wrap > .ms-options::-webkit-scrollbar-thumb:hover {
+  background: rgba(74,74,74,.35); 
+}
+.se-filter .dropdown-sort.bds .ul-check-radio li:first-child{
+    padding-left: 20px;
+}
+.se-filter .col-item .dropdown-sort.bds .dropdown-menu{
+    min-width: 125px;
+}
+.se-filter-sub .col-city .select, .se-filter-sub .col-street .select{
+    border: none;
+    font-size: 14px;
+    color: #242933;
+    background: #F4F4F4;
+    padding-top: 3px;
+}
+.div-select.btn-select{
+    width: 100%;
+}
+.div-select.btn-select:after{
+    content: '\f107';
+    display: inline-block;
+    font: normal normal normal 18px/1 FontAwesome;
+    margin-left: 2px;
+    position: absolute;
+    font-size: 22px;
+    color: #8E8E93;
+    top: 9px;
+    right: 20px;
+    border: 0;
+    margin-top: 0;
+}
+.se-filter .dropdown-sort #dropdown_year:after{
+    right: 4px;
+}
+.col-3d-touring-top {
+    margin-top: -30px;
+}
+
+.search-bar-on-top .se-filter .col-property .ms-options-wrap > .ms-options > ul label.select-all{
+    padding: 10px 12px 9px 48px;
+    border: none;
+    border-top: 1px solid #EEEFEE;
+    background-color: #F4F4F4;
+    margin: 0;
+}
+.search-bar-on-top .se-filter .col-property .ms-options-wrap label.select-all > span{
+    top: 11px;
+    left: 17px !important;
+}
+.search-bar-on-top .se-filter .col-property .ms-options-wrap label.select-all > span:before, .search-bar-on-top .se-filter .col-property .ms-options-wrap label.checkbox>span:before{
+    top: 2px;
+    left: 0px;
+    background: url('/assets/images/ver-5/ic-checkbox-b.png') no-repeat center ;
+}
+.search-bar-on-top .se-filter .col-property .ms-options-wrap > .ms-options ul > li.optgroup label.select-all + ul li label.checkbox>span{
+    top: 3px;
+}
+.search-bar-on-top .se-filter .col-property .ms-options-wrap > .ms-options > ul > li.optgroup{
+    padding: 0;
+    border: none;
+}
+.search-bar-on-top .se-filter .col-property .ms-options-wrap > .ms-options{
+    overflow-x: hidden;
+    min-height: inherit !important;
+    max-height: inherit !important;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+    min-width: 222px;
+}
+.search-bar-on-top .se-filter .col-property .ms-options-wrap > .ms-options > ul label.select-all .fa-angle-down:before, .search-bar-on-top .se-filter .col-property .ms-options-wrap > .ms-options > ul label.select-all .fa-angle-up:before{
+    content: '';
+    background: url('/assets/images/ver-5/ic-down.png') no-repeat center;
+    width: 12px;
+    height: 8px;
+    display: inline-block;
+    margin-top: 6px;
+}
+.search-bar-on-top .se-filter .col-property .ms-options-wrap > .ms-options > ul label.select-all .fa-angle-up:before{
+    transform: rotate(180deg);
+}
+.search-bar-on-top .se-filter .col-property .ms-options-wrap > .ms-options ul > li.optgroup label.select-all + ul li{
+    padding: 7px 10px 4px 30px;
+}
+.search-bar-on-top .se-filter .col-property .ms-options-wrap > .ms-options ul > li.optgroup label.select-all + ul li label.checkbox{
+    padding-left: 31px;
+}
+.search-bar-on-top .se-filter .col-property .ms-options-wrap label.select-all > span .fa-minus:before{
+    background: url('/assets/images/ver-5/ic-checkbox-t.png') no-repeat center;
+    content: '';
+    display: inline-block;
+    height: 18px;
+    width: 18px;
+}
+.search-bar-on-top .se-filter .col-property .ms-options-wrap > .ms-options > .ms-selectall.global{
+    top: 0 !important;
+    background: #F4F4F4;
+    padding: 8px 10px 7px 47px !important;
+    border-bottom: 1px solid #EEEFEE;
+}
+.search-bar-on-top .se-filter .col-property .ms-options-wrap > .ms-options > ul > li.optgroup:nth-child(2) ul{
+    height: 220px;
+    overflow-y: scroll;
+    column-count: unset !important;
+}
+.search-bar-on-top .se-filter .col-property .ms-options-wrap > .ms-options > ul > li.optgroup:nth-child(2) ul::-webkit-scrollbar{
+  width: 6px;
+}
+.search-bar-on-top .se-filter .col-property .ms-options-wrap > .ms-options > ul > li.optgroup:nth-child(2) ul::-webkit-scrollbar-track{
+  box-shadow: none; 
+  border-radius: 20px;
+  background: #fff;
+}
+.search-bar-on-top .se-filter .col-property .ms-options-wrap > .ms-options > ul > li.optgroup:nth-child(2) ul::-webkit-scrollbar-thumb{
+  background: rgba(74,74,74,.35); 
+  border-radius: 20px;
+}
+.search-bar-on-top .se-filter .col-property .ms-options-wrap > .ms-options > ul > li.optgroup:nth-child(2) ul::-webkit-scrollbar-thumb:hover{
+  background: rgba(74,74,74,.35); 
+}
+.search-bar-on-top .se-filter .ms-options-wrap > .ms-options > ul{
+    padding-top: 0;
+}
+
+@media (min-width: 1200px){
+    .container {
+        max-width: 1230px;
+    }
+}
+.se-filter .ms-options-wrap > .ms-options, .search-muaban .ms-options-wrap > .ms-options{
+    min-height: auto !important;
+}

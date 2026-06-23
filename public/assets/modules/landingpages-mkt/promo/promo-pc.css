@@ -1,0 +1,432 @@
+h3 {
+	font-size: 18px;
+	margin-bottom: 0px;
+}
+
+.mw100 {
+	max-width: 100% !important;
+}
+
+section:hover .entry-head:after {
+	width: 120px;
+}
+
+.entry-head:after {
+	transition: 0.3s;
+}
+
+@media only screen and (max-width: 767px) {
+	h3 {
+		font-size: 16px;
+	}
+
+	.form-contact .form-title img {
+		left: 0px;
+		width: 40%;
+	}
+
+	.banner-home .container {
+		padding-top: 30px;
+		padding-bottom: 30px;
+	}
+
+	.banner-home .divtext h1 {
+		margin-bottom: 5px;
+	}
+
+	.banner-home .divtext p.cl2 {
+		margin-bottom: 120px;
+	}
+
+	.banner-home .divtext .btn {
+		margin-bottom: 0px;
+	}
+}
+
+@media (min-width: 415px) and (max-width: 1024px) {
+	.entry-head .ht {
+		padding-top: 20px;
+	}
+}
+
+@media only screen and (max-width: 500px) {
+	.sec-h-4 .entry-head .ht {
+		max-width: 85%;
+		margin: 0 auto;
+		padding-bottom: 10px;
+	}
+
+	.sec-cta .item .desc {
+		max-width: 89%;
+		margin: 0 auto;
+	}
+}
+
+@media (min-width: 350px) and (max-width: 415px) {
+	.form-contact .form-title {
+		padding-right: 50px;
+	}
+
+	.sec-cta .item .desc {
+		margin-bottom: 5px;
+	}
+
+	.entry-head .ht {
+		max-width: 60%;
+		margin: 0 auto;
+		padding-bottom: 10px;
+	}
+}
+
+@media only screen and (max-width: 320px) {
+	.entry-head .ht {
+		max-width: 80%;
+		margin: 0 auto;
+		padding-bottom: 10px;
+	}
+
+	.banner-home .divtext .btn {
+		min-width: 130px;
+	}
+}
+
+/* MODAL
+------------------------------------------------------------------------------
+*/
+.modal {
+	display: none;
+}
+
+.modal {
+	position: fixed;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	left: 0;
+	z-index: 1050;
+	display: none;
+	overflow: hidden;
+	-webkit-overflow-scrolling: touch;
+	outline: 0;
+	/* Modal Content/Box */
+	/* The Close Button */
+}
+
+.modal .modal-dialog {
+	width: 1140px;
+	max-width: 94%;
+	margin: 50px auto 0;
+	-webkit-transform: translate(0, -25%);
+	-ms-transform: translate(0, -25%);
+	transform: translate(0, -25%);
+}
+
+.modal .modal-content {
+	position: relative;
+	background-color: #fff;
+	-webkit-background-clip: padding-box;
+	background-clip: padding-box;
+	border: 1px solid #999;
+	border: 1px solid rgba(0, 0, 0, 0.2);
+	border-radius: 6px;
+	outline: 0;
+	-webkit-box-shadow: 0 3px 9px rgba(0, 0, 0, 0.5);
+	box-shadow: 0 3px 9px rgba(0, 0, 0, 0.5);
+}
+
+.modal .close {
+	position: absolute;
+	width: 40px;
+	height: 40px;
+	top: 0;
+	background: #fff;
+	right: 0;
+	z-index: 10;
+	text-align: center;
+	color: #000;
+	line-height: 40px;
+	font-size: 18px;
+	border-radius: 3px;
+}
+
+.modal .close:hover,
+.modal .close:focus {
+	color: black;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.in.modal .modal-dialog {
+	-webkit-transform: translate(0);
+	-ms-transform: translate(0);
+	transform: translate(0);
+}
+
+.modal-open .modal {
+	overflow-x: hidden;
+	overflow-y: auto;
+}
+
+.modal-backdrop {
+	position: fixed;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	left: 0;
+	z-index: 1040;
+	background-color: #000;
+}
+
+.fade.modal-backdrop {
+	filter: alpha(opacity=0);
+	opacity: 0;
+}
+
+.in.modal-backdrop {
+	filter: alpha(opacity=50);
+	opacity: 0.5;
+}
+
+#modal-confirm .modal-body {
+	padding: 25px;
+}
+#modal-confirm .modal-body p {
+	color: #676767;
+	font-size: 24px;
+	line-height: 32px;
+	position: relative;
+}
+#modal-confirm .modal-body p:before {
+	content: '';
+	display: inline-block;
+	width: 60px;
+	height: 60px;
+	position: absolute;
+	top: 0;
+	left: 50%;
+	margin-left: -30px;
+	background: url('/assets/images/svg-icons.svg?v=03.06.2019') no-repeat -417px -495px;
+}
+#modal-confirm .modal-body .btn-save {
+	font-size: 18px;
+	color: #fff;
+	background-color: #f17423;
+	margin: 20px 0 25px;
+	width: 350px;
+	height: 46px;
+}
+#modal-info .modal-body {
+	padding: 30px 30px 40px;
+}
+#modal-info .modal-body p {
+	color: #676767;
+	font-size: 26px;
+	line-height: 32px;
+	position: relative;
+	padding-top: 70px;
+}
+#modal-info .modal-body p:before {
+	content: '';
+	display: inline-block;
+	width: 60px;
+	height: 60px;
+	position: absolute;
+	top: 0;
+	left: 50%;
+	margin-left: -30px;
+	background: url('/assets/images/svg-icons.svg?v=03.06.2019') no-repeat -211px -495px;
+}
+#modal-done .modal-body {
+	padding: 30px 30px 40px;
+}
+#modal-done .modal-body p {
+	color: #676767;
+	font-size: 26px;
+	line-height: 32px;
+	position: relative;
+	padding-top: 70px;
+}
+#modal-done .modal-body p:before {
+	content: '';
+	display: inline-block;
+	width: 60px;
+	height: 60px;
+	position: absolute;
+	top: 0;
+	left: 50%;
+	margin-left: -30px;
+	background: url('/assets/images/svg-icons.svg?v=03.06.2019') no-repeat -281px -495px;
+}
+
+#modal-done.modal-popup:before {
+	content: '';
+	display: inline-block;
+	height: 100%;
+	vertical-align: middle;
+	margin-right: -4px;
+}
+
+#modal-done {
+	padding: 0 !important;
+	text-align: center;
+	position: fixed;
+}
+
+#modal-done .close {
+	float: right;
+	font-size: 21px;
+	font-weight: bold;
+	line-height: 1;
+	color: #000;
+	text-shadow: 0 1px 0 #fff;
+	filter: alpha(opacity=20);
+	opacity: 0.2;
+}
+#modal-done button.close {
+	-webkit-appearance: none;
+	padding: 0;
+	cursor: pointer;
+	background: transparent;
+	border: 0;
+}
+#modal-done.modal-popup .close {
+	opacity: 1;
+	position: absolute;
+	right: 10px;
+	top: 15px;
+	width: 20px;
+	height: 20px;
+	background: url(/assets/images/svg-icons.svg?v=03.06.2019) no-repeat -185px -11px
+		transparent;
+	z-index: 10;
+}
+#modal-done .modal-dialog {
+	max-width: inherit;
+	width: 600px;
+	margin: 30px auto;
+	vertical-align: middle;
+	display: inline-block;
+	position: relative;
+}
+
+#loadding-ajax {
+	display: none;
+	width: 100%;
+	position: fixed;
+	top: 0px;
+	left: 0px;
+	height: 100%;
+	background-color: #00000090;
+	z-index: 99999;
+	padding-top: 20%;
+	text-align: center;
+	font-size: 16px;
+}
+
+#loadding-ajax > .text {
+	margin-top: 10px;
+	color: #fff;
+}
+#loadding-ajax > img {
+	display: inline-block;
+}
+
+.help-block {
+	display: block;
+	margin: -16px 0px;
+	color: #a94442;
+	position: absolute;
+}
+
+.accodion-content.entry-content .inner .orange-bold {
+	font-weight: bold;
+	color: rgb(255, 153, 0);
+}
+
+.accodion-content.entry-content .inner ul.dotted-square li {
+	list-style-type: square;
+}
+
+.accodion-content.entry-content .inner ul.dotted-circle li {
+	list-style-type: circle;
+}
+
+.sec-cta .item {
+	max-width: 600px;
+}
+
+.sec-cta .item .desc {
+	font-size: 36px;
+}
+
+#header #logo img {
+	width: 150px;
+}
+.btn-no-hover{
+    background-color: #EF7733 !important;
+    border: none !important;
+}
+.km-mobile .banner-home .divtext {
+    margin-top: -15px;
+}
+.table-price{
+    min-width: 735px !important;
+}
+.consultListingType {
+    color: #8e8e8e;
+}
+#modal-error .modal-body {
+    margin-top: 150px;
+	padding: 30px 30px 40px;
+}
+#modal-error .modal-body p {
+	color: #676767;
+	font-size: 26px;
+	line-height: 32px;
+	position: relative;
+	padding-top: 70px;
+}
+.modal-popup .modal-content {
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+.modal-popup .modal-content:before {
+    background: rgba(241,117,35,1);
+    background: -moz-linear-gradient(left,rgba(241,117,35,1) 0,rgba(241,117,35,.94) 20%,rgba(0,103,221,.72) 100%);
+    background: -webkit-gradient(left top,right top,color-stop(0,rgba(241,117,35,1)),color-stop(20%,rgba(241,117,35,.94)),color-stop(100%,rgba(0,103,221,.72)));
+    background: -webkit-linear-gradient(left,rgba(241,117,35,1) 0,rgba(241,117,35,.94) 20%,rgba(0,103,221,.72) 100%);
+    background: -o-linear-gradient(left,rgba(241,117,35,1) 0,rgba(241,117,35,.94) 20%,rgba(0,103,221,.72) 100%);
+    background: -ms-linear-gradient(left,rgba(241,117,35,1) 0,rgba(241,117,35,.94) 20%,rgba(0,103,221,.72) 100%);
+    background: linear-gradient(to right,rgba(241,117,35,1) 0,rgba(241,117,35,.94) 20%,rgba(0,103,221,.72) 100%);
+    content: '';
+    display: inline-block;
+    width: 100%;
+    height: 4px;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+.modal-popup .close {
+    opacity: 1;
+    position: absolute;
+    right: 10px;
+    top: 15px;
+    width: 20px;
+    height: 20px;
+    background: url(/assets/images/svg-icons.svg?v=14.05.2020) no-repeat -185px -11px transparent;
+    z-index: 10;
+}
+button.close {
+    -webkit-appearance: none;
+    padding: 0;
+    cursor: pointer;
+    background: 0 0;
+    border: 0;
+}
+@media (min-width: 768px){
+    #modal-error .modal-dialog {
+        width: 600px !important;
+        margin: 30px auto !important;
+    }
+}

@@ -1,0 +1,9 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "vn.vietnamgroove.sam",
+    "sha256_cert_fingerprints":
+    ["53:B9:25:B2:0C:32:7C:BF:8A:AF:45:D9:93:E2:0C:AA:3C:01:83:8C:0B:5F:63:A4:2B:AE:0E:39:19:B5:B5:79","24:FB:DA:AD:21:83:E1:D0:DF:A2:FF:96:4F:0C:A0:E0:F0:E7:C3:0C:BF:BC:4C:FC:02:77:A7:79:95:15:B8:1F"]
+  }
+}]

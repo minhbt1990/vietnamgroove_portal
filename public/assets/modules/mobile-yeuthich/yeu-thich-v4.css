@@ -1,0 +1,426 @@
+@media only screen and (max-width:767px) { 
+    
+    #btnSchedule:hover, #btnSchedule:focus {
+        color: #fff;
+        text-decoration: none;
+    }
+
+    .item .bl-check {
+        background: rgba(0,0,0,.4);
+        width: 34px;
+        height: 34px;
+        position: absolute;
+        right: -5px;
+        top: -7px;
+        z-index: 3;
+        border-radius: 50%;
+        border: 1px solid #fff;
+    }
+
+    .item .bl-check.active {
+        background: url(/assets/images/version-4/icons/mobile/ic-checkbox.png) no-repeat center rgba(0,0,0,.4);
+        background-size: 18px auto;
+    }
+
+    .item .bl-check.ck_choose_listing  {
+        display:none !important;
+    }
+    
+    .item .imeta-1 {
+        position:relative;
+    }
+
+    .form-love .bl-hour {
+        margin-bottom:15px;
+    }
+
+    .form-datlich .rowlabel .title strong {
+        color:#EF7733;
+    }
+    .rowlabel .col-50.bl-date{
+        margin-right:3%;
+    }
+    .col-50 {
+        width: 48.5%;
+    }
+    .bl-inline {
+        display: inline-block;
+        float: left;
+    }
+    #wrapper .col-no-listing {
+        text-align:center;
+    }
+    
+}
+.form-datlich .form-control-feedback.bv-no-label.glyphicon {
+    top: 22px;
+}
+.list-social .active {
+    color: #337ab7;
+}
+#share-zalo {
+    position: absolute;
+    left: 187px;
+    bottom: 25px;
+}
+.list-social .share-social{
+    width: 50px !important;
+    height: 50px !important;
+    bottom: 34px;
+    margin-right: 5px;
+}
+.col-no-listing {
+    padding-bottom: 25px;
+}
+
+.close {
+	position: absolute;
+	z-index: 1500;
+	right: 0;
+	opacity: 1;
+}
+.bl-a-chat .close{
+    position: relative;
+    float: none;
+}
+/*CTA*/
+#header{
+    -webkit-box-shadow: 0 0 10px rgb(0 0 0 / 20%);
+    box-shadow: 0 0 10px rgb(0 0 0 / 20%);
+}
+.form-datlich{
+    background: #fff;
+    padding-bottom: 20px;
+}
+.wtitle-datlich{
+    border: 0;
+    font-size: 18px;
+    color: #000;
+    font-weight: bold;
+    padding: 30px 0 20px;
+}
+.form-datlich .note{
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+.form-datlich .rowlabel .title{
+    font-weight: bold;
+    color: #242933;
+    margin-bottom: 10px;
+}
+.form-datlich .rowlabel .input{
+    height: 37px;
+    border: 0;
+    background: #F4F4F4;
+    color: #7D7D7D;
+    font-weight: normal;
+    border-radius: 4px;
+    box-shadow: none;
+}
+.form-datlich .btn-cta{
+    width: 100%;
+    background: #EF7733;
+    font-size: 16px;
+    text-transform: none;
+    height: 42px;
+    padding-top: 2px;
+}
+.form-datlich .formgroup{
+    margin-bottom: 10px;
+}
+
+.div-cta{
+    text-align: center;
+    position: relative;
+}
+.div-cta p{
+    padding: 10px 0;
+    border-bottom: 1px solid #D9D9D9;
+    color: #7D7D7D;
+    margin-bottom: 0;
+}
+.div-cta .bl-a-cta{
+    padding-bottom: 20px;
+}
+.div-cta .bl-a-cta a{
+    display: inline-block;
+    position: relative;
+    color: #155AA9;
+    font-weight: bold;
+    font-size: 15px;
+    float: left;
+    width: 50%;
+    padding: 10px 0 5px;
+}
+.div-cta .bl-a-cta a:first-child:after{
+    content: '';
+    display: inline-block;
+    height: 100%;
+    border-left: 1px solid #D9D9D9;
+    position: absolute;
+    right: 0;
+    top: 0; 
+}
+/*.modal-detail*/
+.modal-popup .modal-content:before{
+    display: none;
+}
+.modal-popup.modal-detail .modal-content{
+    border-radius: 4px;
+}
+.modal-detail .modal-body{
+    padding: 20px;
+    min-height: 280px;
+}
+.modal-detail .p-title{
+    color: #4A4A4A;
+    font-size: 21px;
+    line-height: 21px;
+    text-align: center;
+    font-weight: bold;
+    padding-top: 20px;
+    margin-bottom: 10px;
+}
+.modal-popup.modal-detail .close{
+    background: url('/assets/modules/detail/images/ic-close-popup.svg') no-repeat center;
+    right: 15px;
+    top: 15px;
+    height: 25px;
+    width: 25px;
+}
+.modal-popup.modal-detail .close:before{
+    display: none;
+}
+.form-info-cta .form-group{
+    margin-bottom: 10px;
+}
+.form-info-cta .form-control{
+    height: 33px;
+    border: 1px solid #C4C4C4;
+    box-shadow: none;
+    color: #868686;
+}
+.form-info-cta .p-noted{
+    color: #242933;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+.form-info-cta .btn-popup{
+    width: 100%;
+    text-transform: none;
+    height: 48px;
+    font-size: 16px;
+    margin: 2px 0;
+}
+.form-info-cta .p-info{
+    text-align: center;
+    font-size: 14px;
+    color: #242933;
+    margin-bottom: 18px;
+}
+.modal-detail.popup-thankyou .modal-body{
+    min-height: 210px;
+}
+
+#wrapper{
+    background-color: #fff;
+}
+.bl-listing-liked .wtitle{
+    border-bottom: 0;
+    color: #242933;
+    font-size: 21px;
+    font-weight: bold;
+    padding: 18px 12px;
+}
+.bl-listing-liked .item-listing{
+    margin-bottom: 20px;
+}
+.bl-listing-liked .tab-menu{
+    padding: 0 12px;
+    margin-bottom: 10px;
+}
+.bl-listing-liked .tab-menu .item.active {
+    color: #EF7733;
+}
+.bl-listing-liked .tab-menu .item {
+    display: inline-block;
+    font-size: 16px;
+    color: #AAAAAA;
+    margin-right: 24px;
+    letter-spacing: -0.32px;
+    position: relative;
+    padding-bottom: 4px;
+}
+.bl-listing-liked .tab-menu .item.active:before {
+    content: '';
+    display: inline-block;
+    background: #EF7733;
+    width: 70%;
+    height: 4px;
+    position: absolute;
+    bottom: -2px;
+    left: 12px;
+}
+.bl-listing-liked .btn-readmore {
+    width: 100%;
+    background-color: #fff;
+    border: 1px solid #0D58AC;
+    border-radius: 4px;
+    height: 42px;
+    font-size: 14px;
+    color: #0D58AC;
+    font-weight: normal;
+    padding-top: 1px;
+}
+.bl-listing-liked .div-btn{
+    padding: 0 12px;
+}
+.bl-listing-liked .col-padding{
+    padding: 0 12px;
+}
+.share-saved{
+    padding: 10px 12px 20px;
+
+}
+.bl-button-bottom{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    z-index: 10;
+    background: #FFFFFF;
+    box-shadow: 0px -1px 4px rgba(0, 0, 0, 0.1);
+    padding: 5px 0px 22px;
+    height: 75px;
+}
+.bl-button-bottom .a-btn{
+    height: 47px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 14px;
+    line-height: 16px;
+    color: #fff;
+    display: inline-block;
+    width: 46%;
+    margin: 0 2px;
+    padding: 15px 0;
+    position: relative;
+}
+.bl-button-bottom .a-btn.register{
+    background-color: #EF7733;
+}
+.bl-button-bottom .a-btn.call{
+    background-color: #155AA9;
+}
+.bl-button-bottom .ic{
+    vertical-align: middle;
+    margin-top: -2px;
+    display: inline-block;
+    margin-right: 5px;
+}
+.bl-button-bottom .ic:before{
+    width: 20px;
+    height: 20px;
+    background-image: url('/assets/images/ver-5/mobile/mobile-icons-v5.svg');
+}
+.bl-button-bottom .ic-register:before{
+    background-position: 55px -555px;
+}
+.bl-button-bottom .ic-call:before{
+    background-position: 58px -589px;
+}
+.bl-button-bottom .ic-report:before{
+    width: 30px;
+    height: 30px;
+    background-position: -467px 4px;
+}
+.bl-button-bottom .see-report{
+    background-color: #EF7733;
+    border-radius: 6px;
+    height: 48px;
+    font-weight: bold;
+    font-size: 16px;
+    color: #fff;
+    display: block;
+    margin: 0 12px;
+    padding: 12px;
+    line-height: 10px;
+}
+#footer {
+    display: none;
+}
+.bl-listing-liked .bl-info-listing .h3-title-price{
+    margin-top: 5px;
+}
+
+.bl-call{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    z-index: 1000;
+    width: 100%;
+    height: calc(100vh);
+    background: rgb(0,0,0,.2);
+    -o-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+    -webkit-transition: all 0.3s ease-in-out;
+}
+.bl-call a{
+    display: block;
+    border-radius: 8px;
+    background: linear-gradient(0deg, #F5F5F5, #F5F5F5);
+    font-size: 16px;
+    line-height: 24px;
+    color: #242933;
+    height: 60px;
+    margin-bottom: 3px;
+    padding: 21px 0;
+}
+.bl-call a.a-tel{
+    background: #fff;
+    color: #155AA9;
+    line-height: 18px;
+    font-weight: bold;
+    padding-top: 20px;
+}
+.bl-call a.a-close{
+    margin-bottom: 0;
+}
+.bl-call .bl-a{
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+    padding: 0 7px;
+    text-align: center;
+}
+.bl-call .ic-call-blue{
+    vertical-align: middle;
+    margin-top: -2px;
+    display: inline-block;
+    margin-right: 8px;
+}
+.bl-call .ic-call-blue:before{
+    width: 20px;
+    height: 20px;
+    background-position: -4px -548px;
+}
+
+.bootstrap-timepicker-widget.dropdown-menu.open {
+    z-index: 10000 !important;
+}
+
+#popup-schedule.modal-popup:before {
+    height: 12% !important;
+}
+.item-listing .bl-check.ck_choose_listing  {
+    display:none !important;
+}
+@media only screen and (max-width: 767px){
+    .bl-info-customer .bl-title {
+        color: #3e3e3e;
+        text-align: center;
+        padding: 0 10px 10px;
+        font-weight: 700;
+    }
+}

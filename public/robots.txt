@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /public_html
+Disallow: /tin-tuc/wp-includes/
+Disallow: /tin-tuc/wp-admin/
+Allow: /tin-tuc/wp-content/uploads/
+Allow: /tin-tuc/wp-includes/js/*
+Allow: /tin-tuc/wp-admin/admin-ajax.php
+Sitemap: https://vietnamgroove.vn/sitemap.xml

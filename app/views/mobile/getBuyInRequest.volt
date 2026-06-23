@@ -1,0 +1,1 @@
+{% include 'mobile/_scrollable_listings' with ["listings" : buyInRequest4, 'type':''] %}

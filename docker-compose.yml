@@ -1,0 +1,31 @@
+version: '3.7'
+services:
+
+  # The Application
+  app:
+    image: amqamq/phalcon:7.2-fpm-alpine
+    container_name: portal-app
+    working_dir: /var/www
+    restart: unless-stopped
+    volumes:
+      - ./:/var/www/
+      - ./php/local.ini:/usr/local/etc/php/conf.d/local.ini
+    tty: true
+    ports:
+      - "9000:9000"
+# The Web Server
+  web:
+    image: nginx:1.17-alpine
+    container_name: portal-web
+    restart: unless-stopped
+    tty: true
+    extra_hosts:
+      - "bando.vietnamgroove.vn:10.158.19.14"
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./:/var/www
+      - ./nginx/conf.d/:/etc/nginx/conf.d/
+    depends_on:
+      - app

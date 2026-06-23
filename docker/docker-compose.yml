@@ -1,0 +1,32 @@
+version: '3.7'
+services:
+
+  # The Application
+  app:
+    image: localhost:5000/portal-app
+    container_name: portal-app
+    working_dir: /var/www/html
+    restart: unless-stopped
+    volumes:
+      - ./php/local.ini:/usr/local/etc/php/conf.d/local.ini
+      - ./cache:/var/www/html/cache
+    tty: true
+    ports:
+      - "9000:9000"
+# The Web Server
+  web:
+    image: localhost:5000/portal-web
+    container_name: portal-web
+    restart: unless-stopped
+    tty: true
+    extra_hosts:
+      - "bando.vietnamgroove.vn:10.158.19.14"
+    ports:
+      - "80:80"
+      - "443:443"
+    working_dir: /var/www/html
+    volumes:
+      - ./storage/logs/:/var/log/nginx
+      - ./cache:/var/www/html/cache
+    depends_on:
+      - app

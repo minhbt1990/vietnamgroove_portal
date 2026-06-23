@@ -1,0 +1,527 @@
+<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyA63Gx61Bfl3IiPziUWpblq4DY-q4caXLM&libraries=places" async defer></script>
+<div class="bl-content">
+    <div id="bl-child-header-mobile" class="header-mobile bl-header-page" style="display: none">
+        <div class="bl-inline col-10 text-left">
+            <a href="javascript:;" class="a-back back-step-1"></a>
+        </div>
+        <div class="bl-inline col-80 text-center">
+            <p class="p-title">Chọn hình ảnh BĐS</p>
+        </div>
+    </div>
+    <div id="bl-child-header-mobile-step-2" class="header-mobile bl-header-page" style="display: none">
+        <div class="bl-inline col-10 text-left">
+            <a href="javascript:;" class="a-back back-step-2"></a>
+        </div>
+        <div class="bl-inline col-80 text-center">
+            <p class="p-title">Chọn hình ảnh Bản vẽ/Sổ</p>
+        </div>
+    </div>
+    <div class="dang-tin">
+        <div class="bl-banners">
+            {% if bannerPost %}
+                {% include 'mobile/_banner_dangtin' with ["bannerType" : bannerPost] %}
+            {% endif %}
+        </div>
+        <div class="container-fluid content-dangtin dangtin-agent">
+            <!-- content agent mobile -->
+            <div id="form-infos" class="form-horizontal bl-info-credibility form-infos">
+                <h2 class="title-dangtin">Môi giới Gửi BĐS</h2>
+                <input type="hidden" id="socialUid" value="{{ user['socialUid'] }}"/>
+                <div class="row">
+                    <div class="col-sm-12 col-title">
+                        <div class="form-group">
+                            <label class="col-xs-6 control-label">
+                                <span class="text">Loại hình giao dịch</span>
+                                <input type="hidden" name="listingType" id="listingType" value="1">
+                                <input type="hidden" name="listingTypeName" id="listingTypeName" value="bán">
+                            </label>
+                            <div class="col-xs-6">
+                                <div class="row">
+                                    <div class="col-sm-2">
+                                        <div class="bl-radio">
+                                            <input type="radio" class="listingType" name="listingType" data-tab="to-sell" id="sell" data-val="1" value="1" checked>
+                                            <label for="sell">
+                                                Bán
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-2" style="display: none">
+                                        <div class="bl-radio">
+                                            <input class="listingType" type="radio" name="listingType" data-tab="to-rent" id="rent" data-val="2" value="2">
+                                            <label for="rent">
+                                                Cho thuê
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-12">
+                        <div class="form-group">
+                            <label class="col-xs-6 control-label">
+                                <span class="text">Loại bất động sản</span>
+                            </label>
+                            <div class="col-xs-6">
+                                <select id="propertyTypeSell" dir="rtl" class="form-control">
+                                    <option value="8">Chung cư / căn hộ</option>
+                                    <option value="11">Nhà riêng</option>
+                                    <option value="13">Đất nền</option>
+                                </select>
+                            </div> 
+                        </div>
+                    </div>
+                    <div class="col-sm-12 col-title">
+                        <div class="form-group">
+                            <label class="col-xs-12 control-label">
+                                <span class="text">Địa chỉ BĐS <strong class="color-red">*</strong></span>
+                            </label>
+                        </div>
+                    </div>
+                    <div class="col-sm-12 col-border col-address">
+                        <div class="form-group">
+                            <label class="col-xs-4 control-label">
+                                <span class="text">Tỉnh/ thành</span>
+                            </label>
+                            <div class="col-xs-8">
+                                <select class="form-control" dir="rtl" id="city">
+                                    {% for city in cities %}
+                                        <option value="{{city.cityId}}">{{city.cityName}}</option>
+                                    {% endfor %}
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="col-xs-4 control-label">
+                                <span class="text">Quận/ huyện</span>
+                            </label>
+                            <div class="col-xs-8 select-district-fav">
+                                <select class="form-control" dir="rtl" id="district" name="district">
+                                    <option value="">Quận/Huyện</option>
+                                    {% for district in districts %}
+                                        <option value="{{district.districtId}}">{{district.districtName}}</option>
+                                    {% endfor %}
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="col-xs-4 control-label">
+                                <span class="text">Phường/ xã</span>
+                            </label>
+                            <div class="col-xs-8">
+                                <select class="form-control" dir="rtl" id="select-ward" name="ward">
+                                    <option value="">Phường/Xã</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group hidden-feedback-icon">
+                            <label class="col-xs-4 control-label">
+                                <span class="text">Số nhà</span>
+                            </label>
+                            <div class="col-xs-8">
+                                <input name="houseNumber" id="houseNumber" class="form-control" type="text" placeholder="Nhập số nhà" />
+                            </div>
+                        </div>
+                        <div class="form-group hidden-feedback-icon">
+                            <label class="col-xs-4 control-label">
+                                <span class="text">Địa chỉ</span>
+                            </label>
+                            <div class="col-xs-8">
+                                <input name="fullAddress" id="fullAddress" class="form-control" type="text" placeholder="Nhập địa chỉ" />
+                            </div>
+                        </div>
+                        <div class="form-group map-label">
+                            <a id="map-dangtin" class="popup-map-dangtin">Nhập địa chỉ từ bản đồ</a>
+                        </div>
+                    </div>
+                    <!-- content different -->
+                    <div class="content-different" id="content-different">
+                        
+                    </div>
+                    <!-- end content different -->
+                    <div class="col-sm-12 col-title">
+                        <div class="form-group">
+                            <label class="col-xs-12 control-label">
+                                <span class="text">Mô tả và tiện ích
+                        </div>
+                    </div>
+                    <div class="col-sm-12 col-description">
+                        <div class="form-group hidden-feedback-icon">
+                            <textarea name="description" id="description" class="form-control text-description" placeholder="Nhập mô tả" rows="3"></textarea>
+                        </div>
+                    </div>
+                    <div class="col-sm-12 col-title">
+                        <div class="form-group">
+                            <label class="col-xs-6 control-label">
+                                <span class="text">Thông tin chủ nhà</span>
+                            </label>
+                            <div class="col-xs-6">
+                                <div class="bl-radio">
+                                    <input type="checkbox" id="isOwner" class="isOwner" name="isOwner" value="1">
+                                    <label class="label_active label-isOwner" for="isOwner">Chính chủ</label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="infos-owner" class="col-sm-12 col-border col-host">
+                        <div class="form-group">
+                            <label class="col-xs-5 control-label">
+                                <span class="text">Họ tên</span>
+                            </label>
+                            <div class="col-xs-7">
+                                <input name="name" id="name" type="text" class="form-control input-infos-dang-tin" placeholder="Nhập họ tên" />
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="col-xs-4 control-label">
+                                <span class="text">Số điện thoại</span>
+                            </label>
+                            <div class="col-xs-8">
+                                <input name="phone" id="phone"  type="text" class="form-control input-infos-dang-tin" placeholder="Nhập số điện thoại"/>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="col-xs-4 control-label">
+                                <span class="text">Email</span>
+                            </label>
+                            <div class="col-xs-8">
+                                <input name="email" id="email"  type="text" class="form-control input-infos-dang-tin" placeholder="Nhập email" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-12 col-need">
+                        <div class="form-group form-button">
+                            <div class="col-sm-4">
+                                <button id="btnContinue2" class="btn btn-send">Tiếp Tục</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- step 2: upload image -->
+            <div id="form-image" class="form-horizontal bl-info-credibility step-upload" style="display:none">
+                <div class="row">
+                    <div class="col-sm-12 col-title">
+                        <div class="form-group">
+                            <label class="col-sm-12 control-label">
+                                <span class="text">Hình ảnh BĐS</span>
+                                 (tải lên tối thiểu 4 hình)
+                                 <strong class="color-red">*</strong>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="ajax-file-upload-container"></div>
+                </div>
+                <div class="row">
+                    <div class="col-upload">
+                        <div class="images-listing">
+                            <div class="pic-upload">
+                                <div id="updatepic">
+                                    <div class="ajax-upload-dragdrop" style="vertical-align:top;">
+                                        <div class="ajax-file-upload image-upload" style="position: relative; overflow: hidden; cursor: default;">
+                                            <label for="upload-file">
+                                                <img src="/assets/images/version-4/img-upload-2.png" width="103" class="col-upload-img image_listing" alt="submit"/>
+                                            </label>
+                                            <input class="upload-image" type="file" id="upload-file" data-target="#image_listing" name="image_file[]" accept="image/*" multiple>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button id="continue-choose-img" class="btn btn-continue">Tiếp Tục</button>
+                <div class="row">
+                    <div class="col-sm-12">
+                        <div class="col-text-upload">
+                            <p>Quy định ảnh:</p>
+                            <ul>
+                                <li>Hình chụp thể hiện nhiều không gian của bất động sản : đường hẻm , mặt tiền, phòng khách, nhà bếp, ...</li>
+                                <li>Chất lượng hình rõ , đẹp ...</li>
+                                <li>Không chèn thêm số điện thoại, logo, email vào hình ảnh</li>
+                                <li>Không dùng hình ảnh trùng lắp hoặc hình lấy từ internet</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- step 3: choose img cho Pháp lý từ những img đã tải lên-->
+            <div id="tootip-step-3" class="row choose-img-from-step-2 step-upload" style="display: none">
+                <div class="col-sm-12 col-title">
+                    <div class="form-group">
+                        <label class="control-label">
+                            <span class="text">Bản vẽ/sổ</span>
+                            (tải lên tối thiểu 4 hình)
+                            <strong class="color-red">*</strong>
+                        </label>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="ajax-file-upload-container-drawing"></div>
+                </div>
+                <!-- step : finish -->
+                <div id="choose-img" class="form-horizontal bl-info-credibility step-upload step-upload-3" style="display:none">
+                    <div class="row">
+                        <div class="col-upload">
+                            <div class="images-listing">
+                                <div class="pic-upload">
+                                    <div id="updatepic">
+                                        <div class="ajax-upload-dragdrop" style="vertical-align:top;">
+                                            <div class="ajax-file-upload image-upload" style="position: relative; overflow: hidden; cursor: default;">
+                                                <label for="upload-file-drawing">
+                                                    <img src="/assets/images/version-4/img-upload-2.png" width="103" class="col-upload-img image_listing" alt="submit"/>
+                                                </label>
+                                                <input class="upload-image-drawing" type="file" id="upload-file-drawing" data-target="#image_drawing" name="image_file[]" accept="image/*" multiple>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-center">
+                        <button id="btnFinish" class="btn btn-finish">Hoàn Tất</button>
+                    </div>
+                    <div class="row">
+                        <div class="col-sm-12">
+                            <div class="col-text-upload">
+                                <p>Quy định ảnh:</p>
+                                <ul>
+                                    <li>Hình chụp thể hiện nhiều không gian của bất động sản : đường hẻm , mặt tiền, phòng khách, nhà bếp, ...</li>
+                                    <li>Chất lượng hình rõ , đẹp ...</li>
+                                    <li>Không chèn thêm số điện thoại, logo, email vào hình ảnh</li>
+                                    <li>Không dùng hình ảnh trùng lắp hoặc hình lấy từ internet</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- end content agent mobile -->
+        </div>
+        <!-- diy -->
+        <div class="bl-diy" style="display:none">
+            <img class="logo-diy" src="/assets/modules/dang-tin/images/logo-dangtin.png" alt="Mua bán nhà đất, mua bán bất động sản vietnamgroove">
+            <div class="content-diy">
+                <h2 class="text-vietnamgroove">Tải Ứng Dụng vietnamgroove<span class="text-diy">Dịch vụ bất động sản</span></h2>
+            </div>
+            {% if(user['type_user'] is not defined or user['type_user'] == 3 or user['type_user'] == 2) %}
+                <input type="hidden" id="is-owner" value="1"/>
+            {% else %}
+                <input type="hidden" id="is-owner" value="0"/>
+            {% endif %}
+            <div class="bl-input">
+                <div class="div-input">
+                    <input type="text" class="form-control" id="phone-app" placeholder="Nhập số điện thoại"/>
+                    <button class="btn btn-submit" id="submit-phone-app">Nhận link tải app</button>
+                </div>
+            </div>
+            <div class="group-app text-center">
+                <a rel="nofollow" target="_blank" href="https://itunes.apple.com/us/app/apple-store/id1437366845?mt=8">
+                    <div class="div-app app-ios"></div>
+                </a>
+                <a rel="nofollow" target="_blank" href="https://play.google.com/store/apps/details?id=vn.vietnamgroove.sam&hl=vi">
+                    <div class="div-app app-android"></div>
+                </a>
+            </div>
+            <div class="img-mobile">
+                <img alt="Tải ứng dụng Bất Động Sản vietnamgroove cho điện thoại thông minh" src="/assets/images/version-4/diy-app/app-pictures.png" class="center-block"/>
+            </div>
+        </div>
+        <!-- end diy -->
+    </div>
+</div>
+<!-- popup -->
+<div class="modal fade modal-popup" id="popup-register-success" role="dialog">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"></button>
+            <div class="modal-body">
+                <h4>Đăng Ký Thành Công</h4>
+                <p>vietnamgroove đã nhận được thông tin và sẽ liên hệ với bạn trong thời gian sớm nhất</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade modal-popup popup-require-post" id="popup-require-post" role="dialog">
+    <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content content-modal-tuyendung">
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"></button>
+            <div class="modal-body">
+                <h3 class="title-popup">ĐIỀU KHOẢN VÀ ĐIỀU KIỆN CỦA vietnamgroove</h3>
+                <hr/>
+                <div style="padding: 15px;">
+                <h4>Chào mừng bạn đến với vietnamgroove</h4>
+                    <p>Trang web này của vietnamgroove (“Trang Web”) do vietnamgroove Việt Nam (“vietnamgroove”) sở hữu, hoạt động và duy trì. Vui lòng đọc các điều khoản và điều kiện sử dụng này (“Điều Khoản và Điều Kiện”); việc sử dụng Trang Web của vietnamgroove thể hiện việc bạn chấp nhận và đồng ý với các Điều Khoản và Điều Kiện.
+                    Cảm ơn bạn đã quan tâm đến các dịch vụ rao bán/ cho thuê Bất động sản và các dịch vụ pháp lý liên quan của chúng tôi (sau đây gọi tắt là “Các Dịch Vụ”).
+                    Khi sử dụng Các Dịch Vụ của chúng tôi, bạn đồng ý với các điều khoản này (sau đây gọi tắt là “Các Điều Khoản vietnamgroove”)
+                        vietnamgroove có thể thay đổi các Điều Khoản và Điều Kiện mà không cần thông báo trước. Bạn có trách nhiệm tìm hiểu các Điều Khoản và Điều Kiện phiên bản mới nhất trên trang này bất kỳ khi nào sử dụng Trang Web. Trang Web bao gồm các liên kết tới các trang web khác của vietnamgroove, công ty liên kết và các bên thứ ba. Lưu ý rằng việc bạn sử dụng bất kỳ trang web nào trong số này thể hiện việc bạn chấp nhận và đồng ý với các Điều Khoản và Điều Kiện của các trang web tương ứng.</p>
+                    <h4>1. ĐỊNH NGHĨA:</h4>
+                    <p><b>1.1.</b>	<b>“vietnamgroove”</b> nghĩa là vietnamgroove Việt Nam, và/hoặc bất kỳ công ty liên kết, công ty con, tổ chức liên kết của vietnamgroove Việt Nam và các chi nhánh và văn phòng đại diện của vietnamgroove Việt Nam, và “bất kỳ thành viên nào thuộc vietnamgroove Việt Nam” có nghĩa tương tự.</p>
+                    <p><b>1.2.</b>	<b>“Khách hàng”</b> là người sử dụng Các Dịch Vụ của vietnamgroove.</p>
+                    <p><b>1.3.</b> 	<b>“Gửi BĐS”</b> là hoạt động của Khách hàng khi đưa thông tin cá nhân và thông tin liên quan đến Bất động sản lên Tài khoản Gửi BĐS nhằm mục đích đưa Bất động sản tiếp cận tới cá nhân, tổ chức có nhu cầu. Bao gồm nhưng không giới hạn, bắt đầu từ giai đoạn tạo lập Tài khoản Gửi BĐS, tải lên các thông tin bằng bản text, hình ảnh hoặc các trường thông tin có sẵn được định dạng theo dạng 	danh sách hoặc lựa chọn.</p>
+                    <p><b>1.4.</b>	<b>"Bất động sản"</b> bao gồm:</p>
+                <p> - Đất đai;</p>
+                <p>- Nhà, công trình xây dựng gắn liền với đất đai;</p>
+                <p> - Tài sản khác gắn liền với đất đai, nhà, công trình xây dựng;</p>
+                <p> - Tài sản khác theo quy định của pháp luật.</p>
+                    <p><b>  1.5.</b>	<b>“Các Dịch Vụ”</b> nghĩa là tất cả các dịch vụ hiện tại hay tương lai được vietnamgroove cung cấp trực tiếp hay gián tiếp thông qua bất kì thiết bị truy nhập hoặc các hệ thống thông tin, liên lạc, giao dịch bao gồm internet hoặc ứng dụng qua điện thoại hoặc các dịch vụ tự động điện tử khác, có nghĩa là, bao gồm nhưng không giới hạn bởi:</p>
+                <p><b>(a)</b>	Việc mở, duy trì và đóng các tài khoản đăng ký tại trang Web (https://vietnamgroove.vn) của Khách hàng;</p>
+                <p><b>(b)</b>	cấp quyền truy cập Tài khoản Gửi BĐS và yêu cầu Các Dịch Vụ cho Khách hàng, xử lý hồ sơ và đánh giá tính khả thi của Bất động sản, xúc tiến các dịch vụ tài chính hoặc các Bất động sản liên quan cho Khách hàng.</p>
+                    <p><b> 1.6.</b>	<b>"Giao dịch thành công"</b> là Giao dịch Bất động sản giữa cá nhân, tổ chức mua và chủ sở hữu Bất động sản khi có một trong các trường hợp sau:</p>
+            <p><b>(i)  </b>  	Cá nhân, tổ chức mua và chủ sở hữu Bất động sản ký kết hợp đồng hoặc văn bản thỏa thuận về việc thuê hoặc chuyển nhượng Bất động sản; hoặc</p>
+            <p><b> (ii)</b>   	Cá nhân, tổ chức mua thanh toán tiền đặt cọc cho chủ sở hữu Bất động sản để thuê;</p>
+            <p><b>(iii)  </b>	Cá nhân, tổ chức mua và chủ sở hữu Bất động sản đạt được bất kỳ thỏa thuận, cam kết nào bằng văn bản biểu thị cho việc thuê hoặc chuyển nhượng Bất động sản.</p>
+                    <p><b>1.7.</b>	<b>"Phí môi giới"</b> là khoản phí mà Khách hàng phải thanh toán cho vietnamgroove khi Giao dịch thành công. Mức Phí môi giới đã được Khách hàng lựa chọn và trách nhiệm thanh toán Phí môi giới thuộc về thỏa thuận của cá nhân, tổ chức mua và chủ sở hữu Bất động sản.</p>
+            <h4>2. ĐIỀU KIỆN HÀNH VI</h4>
+                    <p><b> 2.1.</b>	<b>Hành vi bị cấm</b></p>
+            <p>Khi sử dụng trang Web và các hoạt động liên quan đến vietnamgroove, bạn đồng ý không:</p>
+            <p>• Cam kết hoặc hỗ trợ hành vi phạm tội;</p>
+            <p> • Tham gia vào các hành động có thể gây ra bất kỳ bất lợi, tổn thất hay thiệt hại nào cho vietnamgroove hay bất kỳ bên thứ ba nào;</p>
+            <p> • Vi phạm các quyền hợp pháp, như bản quyền hay quyền riêng tư hoặc làm mất uy tín của vietnamgroove hoặc bất kỳ bên thứ ba nào;</p>
+            <p>   • Tải lên, sử dụng, phân phát hoặc cung cấp theo bất kỳ cách nào chương trình phần mềm hay dữ liệu, chẳng hạn virút máy tính, với ý định làm hại trang Web, máy chủ, máy tính hay bất kỳ tài sản nào khác của vietnamgroove và bất kỳ bên thứ ba nào;</p>
+            <p>  • Sử dụng địa chỉ email hoặc/và các thông tin cá nhân của một người khác với ý định gây hiểu lầm cho vietnamgroove hay bất kỳ bên thứ ba nào;</p>
+            <p>     • Bất kỳ hoạt động nào mà vietnamgroove cho là không phù hợp</p>
+                    <p><b>  2.2.</b>	<b>Trách nhiệm hành vi</b></p>
+                    <p>Khi Khách hàng chấp nhận các Điều khoản và Điều kiện này đồng nghĩa các thông tin, hành vi hợp pháp trên Trang Web đều có giá trị ghi nhận như thỏa 	thuận bằng văn bản có sự thống nhất của vietnamgroove và Khách hàng. Bao gồm nhưng không giới hạn, việc đồng ý thanh toán Phí môi giới ngay khi Giao dịch thành công.
+                        Khách hàng đồng ý sử dụng Tài khoản Gửi BĐS và Các Dịch Vụ theo quy định tại Điều Khoản và Điều Kiện này, theo bất kỳ thỏa thuận hay điều khoản và điều kiện bổ sung nào hoặc các hướng dẫn sử dụng dịch vụ phát hành bởi vietnamgroove và chỉ cho các mục đích hợp pháp. vietnamgroove có toàn quyền kiểm tra việc sử dụng bất hợp pháp hay bất hợp lệ đối với bất kì Tài khoản Gửi BĐS và Các Dịch Vụ nào và có thể, mà không cần thông báo, đóng Tài khoản Gửi BĐS, đình chỉ hoạt động Tài khoản Gửi BĐS hoặc hạn chế, hủy bỏ dịch vụ nhằm đảm bảo việc tuân thủ Điều Khoản và Điều Kiện, thỏa thuận hay điều khoản và điều kiện bổ sung hoặc các hướng dẫn sử dụng dịch vụ đó và bất kì quy định pháp luật có liên quan nào.</p>
+                    <p><b>2.3.</b>	<b>Chính sách bảo mật</b></p>
+            <p>Bằng cách gửi bất kỳ nhận xét, câu hỏi, thông tin, đề xuất, ý kiến, yêu cầu sử dụng Các dịch vụ, v.v... (“Nhận Xét”) nào tới vietnamgroove, Nhận Xét đó sẽ được xử lý với cách hiểu là bạn đã đồng ý với các điều khoản sau:</p>
+            <p>• vietnamgroove sẽ không coi Nhận Xét là thông tin bí mật hoặc độc quyền.</p>
+            <p>  • vietnamgroove sẽ không có bất kỳ trách nhiệm nào trong việc xem xét, đánh giá hay thông qua các Nhận Xét.</p>
+            <p>    • Ngay cả khi vietnamgroove thông qua bất kỳ nhận xét nào giống hệt hoặc tương tự một phần hoặc toàn bộ Nhận Xét, vietnamgroove cũng không chịu trách nhiệm và trách nhiệm pháp lý cho bất kỳ khoản bồi thường nào.</p>
+            <p>       Trong một số trường hợp, Trang Web yêu cầu người dùng phải nhập thông tin cá nhân như tên, địa chỉ, địa chỉ gửi thư và số điện thoại theo mẫu quy định hoặc yêu cầu lựa chọn các thông tin đó.</p>
+            <p>       Các thông tin cá nhân có thể được chia sẻ hoặc cung cấp cho các hoạt động liên quan đến Bất động sản và/hoặc Các Dịch Vụ tại vietnamgroove hoặc bất kỳ công ty liên kết nào của vietnamgroove tham gia.</p>
+            <p>     vietnamgroove có thể tiết lộ thông tin cá nhân cho các bên thứ ba theo tùy theo yêu cầu sử dụng dịch vụ của Khách hàng, cụ thể:</p>
+            <p>     • Các dịch vụ và Bất động sản được cung cấp trên trang Web được bên thứ ba ký hợp đồng phụ hoặc đại diện.</p>
+            <p>     • Khi phù hợp cho bất kỳ công ty liên kết của chúng tôi để đáp ứng các yêu cầu dịch vụ của Khách hàng.</p>
+            <p>  • Khi được tòa án hoặc luật và quy định yêu cầu.</p>
+                    <p> <b>2.4.</b>	<b>Phản hồi</b></p>
+                    <p>Nếu dịch vụ của vietnamgroove chưa thỏa mãn yêu cầu của Khách hàng, hoặc Khách hàng cho rằng có sự sai sót, Khách hàng vui lòng thông báo cho vietnamgroove. vietnamgroove sẽ tiến hành kiểm tra và sẽ giải quyết vấn đề, nếu xét thấy cần thiết. Tùy theo từng trường hợp, vietnamgroove cũng sẽ thực hiện các biện pháp phù hợp để ngăn chặn sự việc tương tự lặp lại.
+                        Khách Hàng có thể liên lạc với vietnamgroove theo một trong những cách sau để phản hồi hay than phiền:</p>
+            <p>Phản hồi hay than phiền trực tiếp với vietnamgroove tại:</p>
+            <p><b>Trung tâm Dịch Vụ Khách Hàng:</b> *4663</p>
+            <p><b>Email:</b> "mailto:services@vietnamgroove.com"  hoặc</p>
+            <p>Nếu Khách hàng cho rằng phản hồi hay than phiền của mình chưa được giải quyết thỏa đáng và muốn đề đạt đến cấp quản lý cao hơn của vietnamgroove để xem xét, vui lòng gửi thư về:</p>
+            <p>Bộ phận chuyên trách Phản hồi Khách Hàng</p>
+            <p>Công ty TNHH Dịch Vụ vietnamgroove</p>
+            <p>Tòa nhà Flemington, 182 Lê Đại Hành, Quận11, TP Hồ Chí Minh, Việt Nam</p>
+            <p>Nếu Khách Hàng vẫn chưa hài lòng với cách giải quyết của vietnamgroove, Khách hàng có quyền yêu cầu Tòa án có thẩm quyền giải quyết theo quy định của pháp luật.</p>
+            <p><b> 2.5. </b>	<b>Luật và phạm vi áp dụng quyền hạn pháp lý</b><p>
+            <p> Việc sử dụng trang Web và các Điều Khoản và Điều Kiện phải được điều 	chỉnh bởi và được hiểu theo theo Pháp Luật Việt Nam, trừ khi được quy định khác.<p>
+            <h4>3. CAM KẾT</h4>
+            <p>Khách hàng xác nhận rằng Khách hàng đã đọc, hiểu và đồng ý chịu sự ràng buộc bởi Điều Khoản và Điều Kiện. Khách hàng cũng đồng ý rằng Điều Khoản và Điều Kiện này cùng với các mẫu khác nhằm mở Tài khoản Gửi BĐS và các điều khoản và điều kiện khác do vietnamgroove quy định được cung cấp cho Khách hàng liên quan đến Các Dịch Vụ sẽ có hiệu lực, ràng buộc như một hợp đồng giữa Khách hàng và vietnamgroove.</p>
+            </div>
+            </div>
+            </div>
+        </div>
+</div>
+
+<div class="modal fade modal-popup popup-require-price" id="popup-require-price-buy" role="dialog">
+    <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content content-modal-tuyendung">
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"></button>
+            <div class="modal-body" style="padding:0px;">
+                <h3 class="title-popup text-center">TỈ LỆ PHÍ MÔI GIỚI </h3>
+                <table class="table table-bordered">
+                    <thead class="header">
+                        <tr>
+                            <th>Mức giao dịch</th>
+                            <th>Mức phí</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <td>Dưới 1 tỷ</td>
+                        <td>2%</td>
+                    </tr>
+                    <tr>
+                        <td>Từ 1 tỷ đến dưới 1,5 tỷ</td>
+                        <td>15 triệu</td>
+
+                    </tr>
+                    <tr>
+                        <td>Từ 1,5 tỷ đến dưới 2 tỷ </td>
+                        <td>20 triệu</td>
+                    </tr>
+                    <tr>
+                        <td>Từ 2 tỷ trở lên</td>
+                        <td>1%</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade modal-popup popup-require-price" id="popup-require-price-rent" role="dialog">
+    <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content content-modal-tuyendung">
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"></button>
+            <div class="modal-body" style="padding:0px;">
+                <h3 class="title-popup text-center">TỈ LỆ PHÍ MÔI GIỚI </h3>
+                <table class="table table-bordered">
+                    <thead class="header">
+                    <tr>
+                        <th>Mức giao dịch</th>
+                        <th>Mức phí</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <td>˂ 03 tháng </td>
+                        <td>Tùy thoản thuận </td>
+
+                    </tr>
+                    <tr>
+                        <td>03 tháng → 06 tháng </td>
+                        <td>1/2 tháng tiền thuê</td>
+
+                    </tr>
+                    <tr>
+                        <td> 06 tháng → 01 năm </td>
+                        <td>01 tháng tiền thuê</td>
+                    </tr>
+                    <tr>
+                        <td>> 01 năm </td>
+                        <td>Số năm + 01 tháng tiền thuê</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade modal-popup popup-map-dangtin" id="popup-map-dangtin" role="dialog">
+    <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content content-modal-tuyendung">
+            <button type="button" id="close-popup" class="close" data-dismiss="modal" aria-label="Close"></button>
+            <div class="modal-body" style="padding:0px;">
+                <div class="your-card" id="your-card">
+                    <input id="myaddress" type="text" class="your-address form-control" placeholder="Nhập địa chỉ của bạn"/>
+                    <button class="remove-text pull-right"></button>
+                </div>
+                <input type="hidden" id="long" value=""/>
+                <input type="hidden" id="lat" value=""/>
+                <input type="hidden" id="address-done-popup" value=""/>
+                <div id="map"></div>
+                <div class="modal-footer map-footer-mobile">
+                    <div class="text-find">
+                        <p class="">Tìm và di chuyển đến vị trí mong muốn</p>
+                    </div>
+                    <div class="col-btn">
+                        <button type="button" class="btn btn-primary btn-confirm-longlat" data-dismiss="modal" aria-label="Close">Xác nhận</button>
+                        <button type="button" class="btn btn-danger btn-cancel-longlat">Hủy</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- end popup -->
+<script src="/assets/js/app/mobile/dang-tin-moi-gioi-min.js?v={{version}}"></script>

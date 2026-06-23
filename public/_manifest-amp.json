@@ -1,0 +1,22 @@
+{
+    "short_name": "vietnamgroove",
+    "name": "vietnamgroove",
+    "scope": "/",
+    "start_url": "https://vietnamgroove.vn",
+    "icons": [
+        {
+            "src": "https://vietnamgroove.vn/assets/images/icons/favicon.ico",
+            "type": "image/png",
+            "sizes": "192x192"
+        },
+        {
+            "src": "https://vietnamgroove.vn/assets/images/icons/favicon.ico",
+            "type": "image/png",
+            "sizes": "512x512"
+        }
+    ],
+    "background_color": "#D6DBDF",
+    "theme_color": "#D6DBDF",
+    "orientation": "portrait",
+    "display": "standalone"
+}

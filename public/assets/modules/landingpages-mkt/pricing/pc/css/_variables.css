@@ -1,0 +1,40 @@
+@font-face {
+  font-family: 'SF-UI-Display';
+  src: url(../fonts/SF-UI-Display/SF-UI-Display-Regular.otf);
+  font-weight: normal; }
+
+@font-face {
+  font-family: 'SF-UI-Display';
+  src: url(../fonts/SF-UI-Display/SF-UI-Display-Medium.otf);
+  font-weight: 500; }
+
+@font-face {
+  font-family: 'SF-UI-Display';
+  src: url(../fonts/SF-UI-Display/SF-UI-Display-Semibold.otf);
+  font-weight: 600; }
+
+@font-face {
+  font-family: 'SF-UI-Display';
+  src: url(../fonts/SF-UI-Display/SF-UI-Display-Bold.otf);
+  font-weight: 700; }
+
+.font1 {
+  font-family: "SF-UI-Display", sans-serif; }
+
+.font2 {
+  font-family: "DINRoundOT Light", sans-serif; }
+
+.font3 {
+  font-family: "DINRoundOT Medium", sans-serif; }
+
+.font4 {
+  font-family: "DINRoundOT Bold", sans-serif; }
+
+.tRes_140:before {
+  padding-top: 140% !important; }
+
+/* 
+SELECT - INPUT
+--------------------------------------------------------------------------
+*/
+/*--------------------------------------------------------------*/

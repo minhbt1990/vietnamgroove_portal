@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="28px" height="36px" viewBox="0 0 28 36" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 55 (78076) - https://sketchapp.com -->
+    <title>Group 4</title>
+    <desc>Created with Sketch.</desc>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="04.-Tien-ich---danh-gia-3" transform="translate(-255.000000, -1669.000000)" fill="#FFFFFF" fill-rule="nonzero">
+            <g id="Phong-cong-chung" transform="translate(239.000000, 1657.000000)">
+                <g id="Group-4" transform="translate(16.200000, 12.000000)">
+                    <path d="M-2.68229883e-13,4.2 L-2.68229883e-13,35.4 C-2.68229883e-13,35.7313708 0.26862915,36 0.6,36 L23.4,36 C23.7313708,36 24,35.7313708 24,35.4 L24,10.2 C24,10.2 24,10.2 24,10.2 C24.0072262,10.148251 24.0072262,10.095749 24,10.044 L24,10.044 C23.9714766,9.97709478 23.9307881,9.91606203 23.88,9.864 L17.88,3.864 C17.8299577,3.7528167 17.7459251,3.66038079 17.64,3.6 L17.64,3.6 L17.4,3.6 L0.6,3.6 C0.26862915,3.6 -2.68229883e-13,3.86862915 -2.68229883e-13,4.2 Z M21.948,9.6 L18,9.6 L18,5.652 L21.948,9.6 Z M1.2,4.8 L16.8,4.8 L16.8,10.2 C16.8,10.5313708 17.0686292,10.8 17.4,10.8 L22.8,10.8 L22.8,34.8 L1.2,34.8 L1.2,4.8 Z" id="Shape"></path>
+                    <path d="M25.2,31.2 L25.2,32.4 L27,32.4 C27.3313708,32.4 27.6,32.1313708 27.6,31.8 L27.6,0.6 C27.6,0.26862915 27.3313708,4.61852778e-14 27,4.61852778e-14 L4.2,4.61852778e-14 C3.86862915,4.61852778e-14 3.6,0.26862915 3.6,0.6 L3.6,2.4 L4.8,2.4 L4.8,1.2 L26.4,1.2 L26.4,31.2 L25.2,31.2 Z" id="Path"></path>
+                    <polygon id="Path" points="4.8 12 19.2 12 19.2 13.2 4.8 13.2"></polygon>
+                    <polygon id="Path" points="4.8 8.4 9.6 8.4 9.6 9.6 4.8 9.6"></polygon>
+                    <polygon id="Path" points="4.8 15.6 14.4 15.6 14.4 16.8 4.8 16.8"></polygon>
+                    <polygon id="Path" points="15.6 15.6 19.2 15.6 19.2 16.8 15.6 16.8"></polygon>
+                    <polygon id="Path" points="4.8 19.2 19.2 19.2 19.2 20.4 4.8 20.4"></polygon>
+                    <polygon id="Path" points="4.8 26.4 19.2 26.4 19.2 27.6 4.8 27.6"></polygon>
+                    <polygon id="Path" points="10.2 22.8 19.2 22.8 19.2 24 10.2 24"></polygon>
+                    <polygon id="Path" points="4.8 22.8 9 22.8 9 24 4.8 24"></polygon>
+                    <polygon id="Path" points="4.8 30 7.2 30 7.2 31.2 4.8 31.2"></polygon>
+                    <polygon id="Path" points="8.4 30 19.2 30 19.2 31.2 8.4 31.2"></polygon>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

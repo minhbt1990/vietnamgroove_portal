@@ -1,0 +1,200 @@
+=======
+.thankyou-page{
+	font-family: "Helvetica Neue",Helvetica,Arial,sans-serif;
+    position: relative;
+    font-size: 16px;
+    background-color: #fff;
+    color: #1e1e1e;
+}
+.bl-banner{
+	background: url('/assets/images/landing-page/thanks/mobile/banner-thanks.jpg') no-repeat center transparent;
+	background-size: cover;
+	color: #fff;
+	font-weight: 300;
+	height: 413px;
+	font-size: 20px;
+	text-align: center;
+	padding-top: 170px;
+}
+.bl-banner p{
+	margin-bottom: 0;
+}
+.bl-info-thanks{
+	padding: 10px 0 60px;
+	text-align: center;
+}
+.bl-info-thanks p{
+	font-weight: 300;
+	font-size: 22px;
+	margin-bottom: 20px;
+}
+.bl-info-thanks img{
+	width: 50%;
+}
+.bl-info-thanks .btn-backhome{
+	color: #fff;
+	font-size: 15px;
+	font-weight: 300;
+	background-color: #f17423;
+	padding: 15px 25px 0;
+	height: 48px;
+	display: inline-block;
+	border-radius: 4px;
+	margin-bottom: 25px;
+}
+.modal-backdrop.in{
+	opacity: .6;
+}
+.modal-download-app.modal-popup .close:before{
+	display: none;
+}
+.modal-download-app.modal-popup .close{
+	width: 24px;
+	height: 24px;
+	background: url('/assets/modules/landingpages-mkt/thankyou/images/ic-close.png') no-repeat center transparent;
+	position: absolute;
+	right: 10px;
+	top: 10px;
+	background-size: 100% auto;
+	opacity: 1;
+}
+.modal-popup.modal-download-app .modal-dialog{
+	display: inline-block;
+	margin: 15px;
+}
+.modal-popup.modal-download-app:before{
+	height: 100%;
+	width: auto;
+}
+.modal-popup.modal-download-app .modal-content:before{
+	display: none;
+}
+.modal-download-app .modal-content{
+	border-radius: 9px;
+	padding-bottom: 60px;
+	box-shadow: 0 5px 35px rgba(97,97,97,.42);
+	border: 0;
+}
+.modal-download-app .modal-body{
+	padding: 0;
+}
+.modal-download-app .bl-info, .modal-download-app .bl-download{
+	padding: 0 18px;
+}
+.modal-download-app .bl-info{
+	margin-top: -25px;
+}
+.modal-download-app .bl-info ul{
+	padding: 15px 0 10px;
+}
+.modal-download-app .bl-info li{
+	list-style: none;
+	font-size: 16px;
+	color: #1b5eab;
+	position: relative;
+	padding: 5px 0 5px 23px;
+}
+.modal-download-app .bl-info li:after{
+	content: '';
+	display: inline-block;
+	width: 16px;
+	height: 17px;
+	background: url('/assets/modules/landingpages-mkt/thankyou/images/ic-li.png') no-repeat center transparent;
+	background-size: 100% auto;
+	position: absolute;
+	left: 0;
+	top: 5px;
+}
+.modal-download-app .bl-download{
+	display: table;
+	width: 100%;
+}
+.modal-download-app .bl-download p{
+	margin-bottom: 13px;
+}
+.bl-download .bl-a{
+	margin: 0 -7px;
+}
+.bl-download .btn-app{
+	width: 46%;
+    background-position: center;
+    background-color: transparent;
+    background-size: 100% auto;
+    background-repeat: no-repeat;
+    display: inline-block;
+    height: 45px;
+    float: left;
+    margin: 0 7px;
+}
+.bl-download .btn-app.ios{
+	background-image: url('/assets/modules/landingpages-mkt/thankyou/images/appstore.png');
+}
+.bl-download .btn-app.chplay{
+	background-image: url('/assets/modules/landingpages-mkt/thankyou/images/CHplay.png');
+}
+.modal-download-app.app-2 .modal-content{
+	padding-bottom: 45px;
+}
+.modal-download-app.app-2 .bl-info ul{
+	padding: 15px 0 0;
+}
+.modal-download-app.app-2 .bl-info li{
+	font-size: 15px;
+}
+.modal-download-app.app-2 .bl-download p{
+	margin-bottom: 10px;
+}
+.modal-download-app.app-3 .bl-info ul{
+	padding: 20px 0 2px;
+}
+.modal-download-app.app-3 .bl-info, .modal-download-app.app-3 .bl-download{
+	padding: 0 17px;
+}
+.modal-download-app.app-3 .bl-download p{
+	margin-bottom: 12px;
+}
+.modal-download-app.app-3 .bl-info{
+	padding-right: 5px;
+	margin-top: 0;
+}
+.modal-download-app.app-3 .modal-content{
+	border-radius: 0;
+	padding-bottom: 43px;
+}
+.modal-download-app.app-3 .img-text{
+	position: absolute;
+    left: 27px;
+    top: 30px;
+}
+.modal-download-app.modal-popup.app-3 .close {
+    width: 22px;
+    height: 22px;
+    background: url(/assets/modules/landingpages-mkt/thankyou/images/ic-close-2.png) no-repeat center transparent;
+    background-size: 100% auto;
+}
+
+@media(max-width: 375px){
+	.bl-download .bl-a{
+		margin: 0 -8px;
+	}
+	.bl-download .btn-app{
+		width: 45%;
+		margin: 0 8px;
+	}
+	.modal-download-app.app-3 .img-text {
+	    left: 25px;
+	    top: 25px;
+	}
+}
+@media(max-width: 360px){
+	.bl-download .bl-a{
+		margin: 0 -9px;
+	}
+	.bl-download .btn-app{
+		width: 44%;
+		margin: 0 9px;
+	}
+	.modal-download-app.app-3 .img-text {
+	    top: 22px;
+	}
+}

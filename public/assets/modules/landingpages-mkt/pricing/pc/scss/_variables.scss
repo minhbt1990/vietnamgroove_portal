@@ -1,0 +1,85 @@
+// DEFAULT
+$color1: #EF7733;  
+$color2: #0f6a9d;
+$color3: #5E5E5E;
+$color4: #555555; 
+$color5: #1E1E1E;
+$color6: #A6A6A6;  
+
+$colorGray: #898989;
+
+
+$cl1: $color1;  
+$cl2: $color2;
+$cl3: $color3;  
+$cl4: $color4;  
+$cl5: $color5;  
+$cl6: $color6;  
+
+$section_pd : 40px;   
+$section_pd_mb : 30px; 
+$space-list-item : 30px;  
+
+$effect_delay :0.2;
+
+//@import url('https://fonts.googleapis.com/css?family=Quicksand:400,500,700|Roboto:100,300,400,400i,500,700,900&subset=vietnamese');
+
+
+@font-face {
+  font-family: 'SF-UI-Display';
+  src: url(../fonts/SF-UI-Display/SF-UI-Display-Regular.otf);
+  font-weight: normal;
+} 
+@font-face {
+  font-family: 'SF-UI-Display';
+  src: url(../fonts/SF-UI-Display/SF-UI-Display-Medium.otf);
+  font-weight: 500;
+} 
+@font-face {
+  font-family: 'SF-UI-Display';
+  src: url(../fonts/SF-UI-Display/SF-UI-Display-Semibold.otf);
+  font-weight: 600;
+} 
+@font-face {
+  font-family: 'SF-UI-Display';
+  src: url(../fonts/SF-UI-Display/SF-UI-Display-Bold.otf);
+  font-weight: 700;
+} 
+
+
+
+// Font 
+// $font1 : "Helvetica Neue",Helvetica,Arial,sans-serif;
+// $font2 : 'Quicksand', sans-serif;
+// $font3 : 'Roboto', sans-serif;
+
+
+// Font 
+$font1 : 'SF-UI-Display', sans-serif;
+$font2 : 'DINRoundOT Light', sans-serif;
+$font3 : 'DINRoundOT Medium', sans-serif;
+$font4 : 'DINRoundOT Bold', sans-serif;
+
+
+.font1 { font-family: $font1; }
+.font2 { font-family: $font2; }
+.font3 { font-family: $font3; }
+.font4 { font-family: $font4; }
+
+.tRes_140:before {
+    padding-top: 140% !important;
+}
+
+
+
+@import "variables/header";
+@import "variables/menu";
+@import "variables/form";
+@import "variables/slider";
+@import "variables/tabs";
+@import "variables/pagination";   
+@import "variables/thumb";   
+@import "variables/sub";   
+@import "variables/extend";
+
+

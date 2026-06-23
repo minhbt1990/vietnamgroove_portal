@@ -1,0 +1,143 @@
+AddDefaultCharset UTF-8
+ErrorDocument 403 /index.html
+
+RewriteEngine On
+Options +FollowSymlinks
+
+RewriteCond %{THE_REQUEST} ^.*/index\.php
+RewriteRule ^(.*)index.php$ /$1 [R=301,L]
+
+RewriteCond %{HTTP_HOST} ^(?:www\.)?vietnamgroove\.com\.vn$
+RewriteRule .* https://vietnamgroove.vn [L,R=301]
+
+RewriteCond %{HTTP_HOST} ^(?:www\.)?prozy\.vn$
+RewriteRule .* https://vietnamgroove.vn [L,R=301]
+
+RewriteCond %{HTTP_HOST} ^www\.(.*)$ [NC]
+RewriteRule ^(.*)$ https://%1%{REQUEST_URI} [R=301,QSA,NC,L]
+
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP_HOST} ^vietnamgroove.vn$
+RewriteCond %{REQUEST_URI} !^/pagespeed_*
+RewriteCond %{REQUEST_URI} !^/mod_pagespeed_*
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^(.*)$ index.php?_url=/$1 [QSA,L]
+
+<IfModule pagespeed_module>
+#Set to gzip all output
+SetOutputFilter DEFLATE
+
+#exclude the following file types
+SetEnvIfNoCase Request_URI \.(?:exe|t?gz|zip|iso|tar|bz2|sit|rar|png|jpg|gif|jpeg|flv|swf|mp3)$ no-gzip dont-vary
+
+#set compression level
+#DeflateCompressionLevel 9
+
+#Handle browser specific compression requirements
+BrowserMatch ^Mozilla/4 gzip-only-text/html
+BrowserMatch ^Mozilla/4.0[678] no-gzip
+BrowserMatch bMSIE !no-gzip !gzip-only-text/html
+SetEnvIf User-Agent ".*MSIE.*" nokeepalive ssl-unclean-shutdown downgrade-1.0 force-response-1.0
+
+ModPagespeed off
+ModPagespeedRewriteLevel PassThrough
+ModPagespeedEnableFilters inline_import_to_link
+ModPagespeedEnableFilters flatten_css_imports
+ModPagespeedEnableFilters combine_css
+ModPagespeedEnableFilters rewrite_css
+ModPagespeedEnableFilters prioritize_critical_css
+ModPagespeedEnableFilters combine_javascript
+ModPagespeedEnableFilters rewrite_javascript
+ModPagespeedEnableFilters collapse_whitespace
+ModPagespeedEnableFilters rewrite_images
+ModPagespeedEnableFilters move_css_to_head
+ModPagespeedEnableFilters move_css_above_scripts
+ModPagespeedEnableFilters rewrite_css,sprite_images
+ModPagespeedEnableFilters lazyload_images
+ModPagespeedEnableFilters defer_javascript
+
+
+ExpiresActive On
+ExpiresByType text/css A31536000
+ExpiresByType text/x-component A31536000
+ExpiresByType application/x-javascript A31536000
+ExpiresByType application/javascript A31536000
+ExpiresByType text/javascript A31536000
+ExpiresByType text/x-js A31536000
+ExpiresByType text/html A2592000
+ExpiresByType text/richtext A3600
+ExpiresByType image/svg+xml A3600
+ExpiresByType text/plain A3600
+ExpiresByType text/xsd A3600
+ExpiresByType text/xsl A3600
+ExpiresByType text/xml A3600
+ExpiresByType video/asf A31536000
+ExpiresByType video/avi A31536000
+ExpiresByType image/bmp A31536000
+ExpiresByType application/java A31536000
+ExpiresByType video/divx A31536000
+ExpiresByType application/msword A31536000
+ExpiresByType application/vnd.ms-fontobject A31536000
+ExpiresByType application/x-msdownload A31536000
+ExpiresByType image/gif A31536000
+ExpiresByType application/x-gzip A31536000
+ExpiresByType image/x-icon A31536000
+ExpiresByType image/jpeg A31536000
+ExpiresByType application/json A31536000
+ExpiresByType application/vnd.ms-access A31536000
+ExpiresByType audio/midi A31536000
+ExpiresByType video/quicktime A31536000
+ExpiresByType audio/mpeg A31536000
+ExpiresByType video/mp4 A31536000
+ExpiresByType video/mpeg A31536000
+ExpiresByType application/vnd.ms-project A31536000
+ExpiresByType application/x-font-otf A31536000
+ExpiresByType application/vnd.ms-opentype A31536000
+ExpiresByType application/vnd.oasis.opendocument.database A31536000
+ExpiresByType application/vnd.oasis.opendocument.chart A31536000
+ExpiresByType application/vnd.oasis.opendocument.formula A31536000
+ExpiresByType application/vnd.oasis.opendocument.graphics A31536000
+ExpiresByType application/vnd.oasis.opendocument.presentation A31536000
+ExpiresByType application/vnd.oasis.opendocument.spreadsheet A31536000
+ExpiresByType application/vnd.oasis.opendocument.text A31536000
+ExpiresByType audio/ogg A31536000
+ExpiresByType application/pdf A31536000
+ExpiresByType image/png A31536000
+ExpiresByType application/vnd.ms-powerpoint A31536000
+ExpiresByType audio/x-realaudio A31536000
+ExpiresByType image/svg+xml A31536000
+ExpiresByType application/x-shockwave-flash A31536000
+ExpiresByType application/x-tar A31536000
+ExpiresByType image/tiff A31536000
+ExpiresByType application/x-font-ttf A31536000
+ExpiresByType application/vnd.ms-opentype A31536000
+ExpiresByType audio/wav A31536000
+ExpiresByType audio/wma A31536000
+ExpiresByType application/vnd.ms-write A31536000
+ExpiresByType application/font-woff A31536000
+ExpiresByType application/font-woff2 A31536000
+ExpiresByType application/vnd.ms-excel A31536000
+ExpiresByType application/zip A31536000
+
+# Default directive
+ExpiresDefault "access plus 6 month"
+# My favicon
+ExpiresByType image/x-icon "access plus 1 year"
+# Images
+ExpiresByType image/gif "access plus 6 month"
+ExpiresByType image/png "access plus 6 month"
+ExpiresByType image/jpg "access plus 6 month"
+ExpiresByType image/jpeg "access plus 6 month"
+# CSS
+ExpiresByType text/css "access plus 1 month"
+# Javascript
+ExpiresByType text/x-javascript "access plus 1 month"
+ExpiresByType application/javascript "access plus 1 year"
+</IfModule>
+
+<FilesMatch "apple-app-site-association">
+    ForceType application/json
+</FilesMatch>

@@ -1,0 +1,189 @@
+.aboutus-page{
+    background-color: #fff;
+    font-family: 'Roboto', sans-serif;
+    color: #676767;
+    font-size: 15px;
+}
+.aboutus-page h2.title{
+    text-align: center;
+    color: #363636;
+    font-size: 15px;
+    font-weight: 600;
+    border-bottom: 2px solid #F37406;
+    display: inline-block;
+    padding-bottom: 1px;
+    margin-bottom: 30px;
+}
+.aboutus-page h3.title{
+    text-align: center;
+    color: #676767;
+    font-size: 18px;
+    font-weight: 500;
+    display: inline-block;
+    margin: 0 0 22px;
+}
+.aboutus-page .title-ceo{
+    font-size: 24px;
+    line-height: 28px;
+    letter-spacing: -0.4px;
+    border-bottom: 2px solid #F37406;
+    display: inline-block;
+    color: #363636;
+    font-weight: 400;
+    position: relative;
+    margin-bottom: 30px;
+}
+.aboutus-page .title-ceo b{
+    font-weight: 500;
+}
+.aboutus-page .title-ceo:before{
+    content: '';
+    display: inline-block;
+    width: 72px;
+    height: 72px;
+    background: url('/assets/modules/mobile-about/images/ic-quotes.svg') no-repeat;
+    position: absolute;
+    left: 0;
+    top: -13px;
+}
+.bl-banner{
+    background-color: #F9FAFB;
+    padding: 30px 12px 34px;
+}
+.bl-banner-info img{
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    margin-top: -6px;
+}
+.bl-banner-info p{
+    color: #676767;
+    font-size: 15px;
+    font-weight: 400;
+    font-family: 'Open Sans', sans-serif;
+    text-align: justify;
+}
+.bl-aboutus-1{
+    padding: 10px 12px 0;
+}
+.bl-aboutus-1 .bl-text p, .bl-vietnamgroove .bl-text p{
+    text-align: justify;
+    letter-spacing: -0.41px;
+    margin-bottom: 18px;
+}
+.aboutus-page .bl-aboutus-2 h2.title{
+    margin: 40px 0 32px;
+}
+.bl-aboutus-2{
+    position: relative;
+    padding: 0 12px 32px 20px;
+}
+.bl-aboutus-2 ul{
+    position: relative;
+    padding: 0;
+    margin-top: 30px;
+}
+.bl-aboutus-2 ul:before{
+    content: '';
+    display: inline-block;
+    height: 99%;
+    width: 2px;
+    background-color: #EAEAEA;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+.bl-aboutus-2 li{
+    list-style: none;
+    color: #676767;
+    padding: 5px 0;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    position: relative;
+    padding: 0 0px 22px 30px;
+    letter-spacing: -0.41px;
+}
+.bl-aboutus-2 li:last-child{
+    padding-bottom: 0;
+}
+.bl-aboutus-2 li span{
+    display: inline-block;
+}
+.bl-aboutus-2 li:before{
+    content: '';
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 3px solid #fff;
+    box-shadow: 0 2px 2px rgba(176,176,176,.35);
+    position: absolute;
+    left: -8px;
+    top: 0;
+    background-color: #f17423;
+}
+.bl-aboutus-2 .span-year{
+    color: #676767;
+    font-weight: 700;
+    margin-right: 7px;
+}
+.bl-aboutus-2 .span-year.now{
+    color: #363636;
+}
+.bl-aboutus-3{
+    text-align: center;
+    padding-bottom: 2px;
+}
+.aboutus-page .bl-aboutus-3 h2.title{
+    margin: 40px 0 32px;
+}
+.bl-aboutus-3 a{
+    display: block;
+}
+.bl-aboutus-3 a p{
+    font-weight: 500;
+    font-size: 16px;
+    color: #f17423;
+    padding-top: 10px;
+    padding-bottom: 4px;
+}
+.bl-vietnamgroove{
+    background: #F9FAFB;
+    padding: 14px 12px 30px;
+    position: relative;
+}
+.bl-vietnamgroove .title-vietnamgroove{
+    font-weight: bold;
+    font-size: 16px;
+    line-height: 19px;
+    letter-spacing: -0.4px;
+    color: #F37406;
+    margin-bottom: 25px;
+}
+.bl-vietnamgroove .title-vietnamgroove span{
+    color: #155AA9;
+}
+.bl-vietnamgroove .bl-text p.slogan{
+    text-align: center;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #F37406;
+    padding-bottom: 0;
+    margin: 0;
+}
+.bl-vietnamgroove .border-top-bottom:before, .bl-vietnamgroove .border-top-bottom:after, .bl-aboutus-2 .border-bottom:after{
+    content: '';
+    display: block;
+    height: 1px;
+    width: 94%;
+    background-color: #ECE9F1;
+    position: absolute;
+    left: 12px;
+}
+.bl-vietnamgroove .border-top-bottom:before{
+    top: 0;
+}
+.bl-vietnamgroove .border-top-bottom:after, .bl-aboutus-2 .border-bottom:after{
+    bottom: 0;
+}

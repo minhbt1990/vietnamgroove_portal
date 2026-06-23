@@ -1,0 +1,19 @@
+/*Popup*/
+#testModal .container {
+    max-width: 570px;
+    text-align: center;
+}
+
+#testModal .container .title-main {margin-bottom: 15px;}
+#testModal .container .title-main p {margin-bottom: 0px;line-height: 30px;font-size: 20px;color: #1e1e1e;}
+#testModal .container .button {margin-bottom: 30px;}
+#testModal .container .button a {padding: 0 45px;margin: 0 10px;font-size: 15px;}
+#testModal .container .button a.login:hover {background-color: #EF7733;border-color: #EF7733;}
+#testModal .container .button a.sign-in {background-color: #2866B0;border-color: #2866B0;}
+#testModal .container .button a:hover {opacity: 0.8;background-color: none;}
+#testModal .container .benefits {max-width: 70%;margin: auto;text-align: left;}
+#testModal .container .benefits .title {font-size: 15px; color: #1e1e1e;margin-bottom: 5px;letter-spacing: 0.2px;}
+#testModal .container .benefits ul {list-style-type: none;}
+#testModal .container .benefits ul li {font-size: 12px; font-weight: 300; color: #1e1e1e; line-height: 25px;position: relative;padding-left: 25px;}
+#testModal .container .benefits ul li span {color: #EF7733;}
+#testModal .container .benefits ul li:before {content: '';position: absolute;top: 50%;left: 8px;background-image: url('./assets/images/list.png');width: 16px;height: 16px;background-repeat: no-repeat;transform: translate(-50%, -50%);-webkit-transform: translate(-50%, -50%);}

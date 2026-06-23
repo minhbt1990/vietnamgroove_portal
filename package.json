@@ -1,0 +1,29 @@
+{
+  "name": "vietnamgroove-portal",
+  "version": "3.0.0",
+  "description": "vietnamgroove Portal",
+  "main": "index.js",
+  "dependencies": {
+    "gulp": "^3.9.1",
+    "gulp-clean-css": "^3.10.0",
+    "gulp-concat": "2.6.1",
+    "gulp-cssmin": "^0.2.0",
+    "gulp-csso": "^3.0.1",
+    "gulp-gzip": "1.4.2",
+    "gulp-minify": "3.1.0",
+    "gulp-uglify": "3.0.1"
+  },
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "compile": "node_modules/.bin/gulp compile",
+    "build": "node_modules/.bin/gulp build",
+    "watch": "node_modules/.bin/gulp watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "author": "Hoang.Phan",
+  "license": "PRIVATE"
+}

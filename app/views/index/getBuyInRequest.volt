@@ -1,0 +1,1 @@
+{% include 'index/_scrollable_listings' with ["listings" : buyInRequest4, 'type':type] %}
